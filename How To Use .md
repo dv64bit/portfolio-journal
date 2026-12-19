@@ -1,4 +1,77 @@
-# Portfolio Journal v7.1 — Prompt Cheat Sheet
+# Portfolio Journal v7.2 — Prompt Cheat Sheet
+
+## Pick up where you left off
+
+These prompts use manually installed skill names. In the Claude Code plugin use `/portfolio-journal:portfolio-journal` or `/portfolio-journal:case-audit`. In Codex use `$portfolio-journal` or `$case-audit`. Replace folder examples with your own authorized paths. The agent runs the helpers.
+
+### 1 · Remember my portfolio
+
+Run from the portfolio directory. Use an existing private journal or explicitly request setup.
+
+```text
+/portfolio-journal
+Set up private tracking here if needed. Inspect my last two case studies
+and the shared components. Remember the type scale, spacing, screenshot
+crops, mobile layout, motion and writing voice. Cite the source of each
+pattern. Keep case-specific exceptions separate. Leave the site unchanged.
+```
+
+When your direction changes, say “Remember that I no longer use device frames for dense dashboards. Keep the phone frame on the onboarding case only.”
+
+### 2 · Collect evidence while I design
+
+Run in the product project, where design decisions and screenshots belong.
+
+```text
+/portfolio-journal
+During this redesign, preserve meaningful alternatives before replacing
+them. Link feedback and constraints to each choice. Review unprocessed
+captures and skip noise. If a missing reason would change the story,
+ask one question at a natural pause. Keep moving if I don't know.
+```
+
+The agent works during active sessions. Optional web sampling below is a separate, bounded process. A screenshot cannot explain why a variant lost.
+
+### 3 · Return in a new session
+
+```text
+/portfolio-journal
+Resume this project. Check the log, unreviewed captures and unanswered
+questions. Show me the strongest decision and the most important gap.
+Don't ask me again about anything I already deferred.
+```
+
+```text
+/case-from-journals
+Use ../product as the project source and this portfolio as the destination.
+Draft the billing case privately. Recheck the saved conventions against
+the current site and apply the billing exceptions. Flag unresolved claims.
+Do not publish or copy the private journal into the portfolio.
+```
+
+### 4 · Add one asset weeks later
+
+```text
+/case-assets
+In the billing case, add one comparison below the renewal decision.
+Check the saved rules against today's components. Reuse the existing
+comparison layout if it still fits. Preserve the original screenshots.
+Verify the result on mobile and desktop. Leave other sections alone.
+```
+
+### 5 · Evaluate the result
+
+```text
+/case-audit
+Give me the ten-dimension quality review of this draft. Cite the exact
+line or visual behind each verdict. Put publication blockers first.
+Show the highest-value edit and tell me what remains unverified.
+No numeric score. Leave the draft unchanged.
+```
+
+For a one-off audit, no journal is needed. To keep memory read-only, say “Use existing conventions but save nothing.” To work only with the current page, say “Use this page alone, without journal history or outside sources.”
+
+[How memory works](skills/portfolio-journal/references/continuity.md) · [Review criteria](skills/portfolio-journal/references/review.md)
 
 ## Optional verification in 7.1
 
@@ -39,7 +112,9 @@ The visual skills can run individually. Art direction plans the placement. Asset
 | Completely rewriting a case study | `/case-rewrite` |
 | Writing a new case study from scratch | `/case-write` |
 | Writing from accumulated project journals | `/case-from-journals` |
-| Reviewing and benchmarking a case study | `/portfolio-journal` |
+| Remembering portfolio conventions or resuming work | `/portfolio-journal` |
+| Reviewing case quality | `/case-audit` |
+| Comparing published cases | `/case-benchmark` |
 
 ---
 

@@ -1,4 +1,12 @@
-# Portfolio Journal v7.1
+# Portfolio Journal v7.2
+
+## Continue across sessions
+
+The existing 13 skills now share [portfolio conventions and evidence follow-up](references/continuity.md) and a [ten-dimension quality review](references/review.md). Ask portfolio-journal to remember conventions in the destination portfolio, preserve options during design and revisit unanswered questions. Ask case-audit for the full review. Writing modes apply the checks privately.
+
+Existing journals work without migration. Update the installed skills. New memory stays in the private journal on this machine and is created only on a requested or authorized tracking write. Keep the journal out of deployments. A different machine needs access to the same authorized records.
+
+[Open the prompt cheat sheet](../../How%20To%20Use%20.md)
 
 ## Optional verification in 7.1
 

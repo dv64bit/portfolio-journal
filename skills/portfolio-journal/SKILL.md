@@ -1,11 +1,13 @@
 ---
 name: portfolio-journal
-description: Capture design evidence, refine or rewrite existing portfolio case studies using available assets, write new product and UI/UX case studies and reconcile multiple project journals. Use at kickoff, before replacing UI, after feedback, for web or native iterations, Figma refinement, past-project recovery, milestone reviews and case study drafts.
+description: Remember portfolio conventions, track missing rationale, evaluate case quality, capture design evidence, refine or rewrite existing portfolio case studies using available assets, write new product and UI/UX case studies and reconcile multiple project journals. Use at kickoff, before replacing UI, after feedback, for web or native iterations, Figma refinement, past-project recovery, milestone reviews and case study drafts.
 ---
 
 # Portfolio journal
 
 Help the designer remember consequential choices without interrupting their build. Work in the background of the current task while the agent is active. Never claim to monitor other tools, other sessions or edits you cannot see.
+
+For portfolio memory, active evidence collection or a return visit read references/continuity.md. Check the appropriate journal on resume, preserve decisions before replacing UI and close gaps without repeatedly questioning the designer. For a quality review use the ten dimensions in references/review.md. Apply these internally while writing. Keep review notes out of the public story.
 
 ## Choose the task
 

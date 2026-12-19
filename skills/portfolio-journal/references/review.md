@@ -29,3 +29,24 @@ For a human evaluation, prepare an anonymized, cleared draft and a separate revi
 4. Recheck revised copy with a fresh reader when available. Report reviewer roles, sample size, exposure, unresolved risks and permission to quote. Without readers, mark human review pending.
 
 For cross-agent comparisons freeze the input packet and prompt, run clean sessions and hide agent names from reviewers. Compare attribution, omissions, tradeoff specificity and unsupported claims before considering style. Never average away privacy or fabrication failures.
+
+## Evidence-based quality review
+
+Use these ten lenses privately for all four writing modes. For a requested full quality review or case-audit, show the results separately from the draft. Honor narrower requests. Assess the actual artifact and its intended role. These are review questions, never required story sections.
+
+| Dimension | What to check |
+| --- | --- |
+| Problem framing | Can the reader identify the person, task, breakdown and consequence from the opening? |
+| Product thinking | What product constraint, user goal or operational cost changed the direction? Is the business connection supported? |
+| Design judgment | Which specific criterion determined the choice? What would reverse it? |
+| Tradeoffs | What did the strongest alternative do better? What cost remains? |
+| Interaction depth | Can the reader predict the target, feedback, failure and recovery for the consequential state? |
+| Visual craft | At actual viewing size, do hierarchy, alignment, legibility, states and captions explain the decision? Mark unavailable if unrendered. |
+| Ownership | Which decisions belonged to the designer, teammates or tools? Is the delivery stage explicit? |
+| Evidence integrity | Can each result be traced to a source with the right population, moment, confidence and sharing rights? |
+| Storytelling | Do the opening, decision headings and ending form a coherent account when skimmed? What can be cut? |
+| Differentiation | Which detail would stop making sense if pasted into another designer's project? Lead with that detail if supported. |
+
+For each lens give a verdict (supported, needs revision, unverified or inapplicable), precise source or missing evidence, consequence and smallest justified action. Explain inapplicable rows. Preserve strengths. Do not add filler to fill a gap or penalize a concept for lacking revenue data. No totals, arbitrary ratings or predicted hiring outcomes.
+
+Flag publication blockers first, including false credit, exposed private material and unsupported outcomes. Separate those from polish. Then identify the highest-value revision with a before/after line or figure treatment. Recheck the revised wording against the same source. For an audit label suggestions as proposed. For writing actually correct issues within scope and flag residual uncertainties. For example, if two screenshots establish placement only, replace “users found it faster” with the specific visible placement change and leave speed unverified.

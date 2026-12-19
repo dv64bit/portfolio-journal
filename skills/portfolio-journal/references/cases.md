@@ -2,6 +2,8 @@
 
 Use this for writing tasks. CORE means the installed portfolio-journal folder. Read CORE/references/editor.md, writing.md and review.md for every mode. Read the relevant section below. These are editorial instructions, never a list of headings to force onto a project. Do the actual work, not a plan or critique alone. The only required input is enough relevant material to write honestly.
 
+Read CORE/references/continuity.md. When authorized, check the destination’s conventions and the source journal’s unresolved gaps independently. Use read-only status during editorial work. Do not expand an existing-only source set. Apply the ten review dimensions privately before delivery.
+
 ## Intake shared by all modes
 
 - Identify the project, source(s), output location, intended role, language and desired intervention from the request and accessible workspace. Preserve the author's voice, first-person ownership and level of certainty. Default to a hybrid product and UI/UX lens in the source language. For a single story with both roles, join the product consequence to the interaction that drives it. Avoid two parallel process narratives.

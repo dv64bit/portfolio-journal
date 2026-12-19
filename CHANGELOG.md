@@ -1,5 +1,10 @@
 # Changes
 
+## 7.2.0
+- Remember portfolio defaults and case exceptions in a private journal, with revision history and source change checks.
+- Review unprocessed captures and track missing rationale without repeating deferred questions.
+- Apply ten evidence-based quality checks to writing and audits. Existing journals need no migration.
+
 ## 7.1.0
 - Add opt-in, bounded web sampling with duplicate suppression, explicit demo markers and redirect checks. Browser helpers now require Playwright 1.48 or newer.
 - Check Android focus before and after capture, validate simulator identifiers and exercise both CLI contracts with fakes.

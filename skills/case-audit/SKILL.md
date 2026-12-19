@@ -18,3 +18,5 @@ Read ../portfolio-journal/references/review.md. Work with the provided story, in
 Lead with the strongest detail to keep and the highest-risk issue. Rank publication blockers first, then comprehension issues, then polish. For each finding anchor the shortest exact phrase or image location, state the reader's question, cite the evidence, and give a supported replacement or deletion. Mark unknowns explicitly. If a claim needs corroboration, say what would settle it. Give a revised opening when that is the main weakness.
 
 End with a second skim of the proposed edits. Name any residual gap. Avoid numeric scores without a defined rubric, arbitrary section requirements and invented critiques. Route an authorized localized edit to case-refine or a new structure to case-rewrite.
+
+For a full audit apply all ten dimensions in the shared review. Give the evidence and remedy for each in a compact table alongside the two reader perspectives. Distinguish missing evidence from poor execution. Never change the site in audit mode.

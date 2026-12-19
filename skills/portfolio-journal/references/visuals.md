@@ -2,6 +2,8 @@
 
 This is private working memory. Use the current project’s approved .portfolio-journal/ location if active, or an explicitly requested private output directory. Otherwise return inline. Never initialize a journal for a standalone request. Prefer existing records over duplicates. Never use sample project content as evidence. Read the project's instructions and privacy boundaries.
 
+Read the installed portfolio-journal references/continuity.md for the destination portfolio. Check defaults and case exceptions before choosing components. Verify live sources before reuse and save only authorized conventions.
+
 ## Direction and component inventory
 
 In visual-direction.md identify the project, source revision, audience, core question, scope, observed site rules, product-specific choices, exceptions and uncertainties. Distinguish measured, read from code and proposed values. Include an ordered narrative map and omissions. In component-inventory.md record stable names, file or selector, API, size behavior and reuse constraints. Inline these sections for small tasks. Match project and revision before reuse. On drift recheck affected selectors and adjacent content, retain decisions still valid, and record the change.
