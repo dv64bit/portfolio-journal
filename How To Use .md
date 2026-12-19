@@ -1,0 +1,310 @@
+# Portfolio Journal v4.1 — Prompt Cheat Sheet
+
+## 1. Which skill should I use?
+
+| Scenario | Command |
+| --- | --- |
+| Starting a new project | `/portfolio-journal` |
+| Redesigning an existing application | `/portfolio-journal` |
+| Recovering an undocumented project | `/portfolio-journal` |
+| Improving an existing case study | `/case-refine` |
+| Completely rewriting a case study | `/case-rewrite` |
+| Writing a new case study from scratch | `/case-write` |
+| Writing from accumulated project journals | `/case-from-journals` |
+| Reviewing and benchmarking a case study | `/portfolio-journal` |
+
+---
+
+## 2. Starting a new project
+
+```text
+/portfolio-journal
+
+Initialize this project for continuous portfolio documentation.
+
+Understand the project context, ask relevant questions and
+update my project instructions.
+
+Automatically document meaningful design decisions, iterations,
+discarded alternatives, feedback, constraints and screenshots
+throughout development.
+```
+
+## 3. Redesigning an existing application
+
+```text
+/portfolio-journal
+
+I am redesigning an existing application.
+
+Understand the current experience and the purpose of redesigning
+it. Preserve existing screenshots and relevant user flows before
+making changes.
+
+Continuously document before-and-after comparisons, design
+decisions, improvements and tradeoffs.
+```
+
+## 4. Recovering an old project without documentation
+
+```text
+/portfolio-journal
+
+Reconstruct the design history of this existing project.
+
+Analyze available Git history, previous implementations,
+screenshots, documentation and design assets.
+
+Recover previous UI states wherever possible. Interview me
+about missing design decisions and their reasoning.
+
+Do not fabricate any historical evidence.
+```
+
+## 5. Recording a specific design decision
+
+```text
+/portfolio-journal
+
+Document this design decision before implementing the change.
+
+Preserve the existing interface, capture a screenshot and
+record the alternatives, reasoning and tradeoffs.
+
+After implementation, capture the updated experience and
+link both versions.
+```
+
+## 6. Documenting feedback
+
+```text
+/portfolio-journal
+
+I received the following feedback:
+
+[Paste feedback]
+
+Document the feedback, identify which design decisions it
+affects and record how we respond to it, including anything
+we decide not to implement and why.
+```
+
+## 7. Conducting competitor analysis
+
+```text
+/portfolio-journal
+
+Research relevant competitors for this particular user flow.
+
+Compare their interaction patterns, strengths, limitations
+and approaches to solving this problem.
+
+Identify opportunities for differentiation and document
+the findings with sources in the project journal.
+```
+
+## 8. Refining an existing case study
+
+```text
+/case-refine
+
+Review and refine this existing case study:
+
+[URL or file path]
+
+Improve its clarity, storytelling, readability, headings,
+design reasoning and visual captions.
+
+Preserve my original voice, structure, facts and assets.
+Make it suitable for a senior product designer portfolio.
+```
+
+## 9. Rewriting without any additional material
+
+```text
+/case-rewrite
+
+Rewrite this entire case study:
+
+[URL or file path]
+
+I have no additional materials to provide. Use only the
+existing content, screenshots and design assets.
+
+Rebuild the narrative around the strongest design decisions,
+constraints, tradeoffs and problem-solving moments.
+
+Avoid rigid UX templates, generic AI writing and unsupported
+claims.
+```
+
+## 10. Writing from a problem statement
+
+```text
+/case-write
+
+Here is the problem statement:
+
+[Describe the problem]
+
+Here are the design directions I explored:
+
+[Describe alternatives or attach screenshots]
+
+Develop a compelling case study that demonstrates product
+thinking, interaction design, critical reasoning, scalability
+and edge-case consideration.
+
+Evaluate the alternatives and distinguish completed work
+from proposed improvements.
+```
+
+## 11. Writing from screenshots and rough notes
+
+```text
+/case-write
+
+I am sharing screenshots, rough notes and design explorations
+from a project.
+
+Analyze the materials, understand the design evolution and
+identify the strongest storytelling opportunities.
+
+Ask me targeted questions wherever important reasoning is
+missing.
+
+Write a complete, polished portfolio case study using the
+available evidence.
+```
+
+## 12. Generating a case study after completing a project
+
+```text
+/case-from-journals
+
+The project is now complete.
+
+Review all portfolio journals, design decisions, feedback,
+research, screenshots, discarded explorations and iterations
+recorded throughout development.
+
+Identify the strongest narrative and generate an exceptional
+senior product designer case study.
+
+Include relevant visual assets, captions, before-and-after
+comparisons, outcomes and learnings.
+```
+
+## 13. Writing directly into your portfolio website
+
+```text
+/case-from-journals
+
+Product project directory:
+[Absolute project path]
+
+Portfolio website directory:
+[Absolute portfolio path]
+
+Collect all relevant journals and design assets from the
+product project.
+
+Understand my existing portfolio's design language, components,
+content structure and writing style.
+
+Create a new case study directly within my portfolio's
+existing framework as an unpublished draft.
+
+Reuse approved assets, verify responsiveness and ensure
+consistency with the rest of my portfolio.
+```
+
+## 14. Reviewing a case study like a hiring manager
+
+```text
+/portfolio-journal
+
+Critically evaluate this case study from the perspective of
+a senior product design hiring manager, design director
+and experienced UI/UX designer.
+
+Evaluate:
+- First impression and scannability
+- Problem framing
+- Product thinking
+- Design reasoning
+- Individual ownership
+- Interaction design depth
+- Visual storytelling
+- Tradeoffs and constraints
+- Evidence and outcomes
+- Writing quality
+
+Score each dimension out of 10 with justification.
+
+Identify weaknesses, missing evidence and specific
+improvements. Be critical and avoid flattering feedback.
+```
+
+## 15. Benchmarking against outstanding portfolios
+
+```text
+/portfolio-journal
+
+Benchmark this case study against relevant, publicly available
+examples of outstanding senior product designer portfolios.
+
+Select comparable projects based on their problem type.
+
+Evaluate the narrative, decision-making, visual hierarchy,
+depth of thinking, evidence and presentation.
+
+Identify where my case study falls short and provide
+specific recommendations with examples and sources.
+```
+
+---
+
+# Universal quality prompt
+
+You can append this to **any writing or rewriting request**.
+
+```text
+QUALITY EXPECTATIONS
+
+Write from the perspective of a highly experienced product
+designer with strong UI/UX craftsmanship, product thinking
+and clear decision-making.
+
+- Choose a narrative structure appropriate to this project.
+- Avoid rigid case study templates.
+- Prioritize design decisions over process documentation.
+- Explain why decisions were made.
+- Demonstrate constraints, alternatives and tradeoffs.
+- Highlight my individual contribution.
+- Make the case study easy to scan and rewarding to read.
+- Use meaningful, project-specific headings.
+- Let visuals support the narrative.
+- Avoid generic AI vocabulary and unnecessary verbosity.
+- Preserve my natural voice.
+- Never invent research, metrics, feedback or design history.
+- Include only sections that add genuine value.
+
+Before delivering the final version, critically review it
+as an experienced design hiring manager, identify weaknesses
+and refine the case study accordingly.
+```
+
+## My recommended everyday workflow
+
+| Project stage | What to use |
+| --- | --- |
+| **Day one** | `/portfolio-journal` — Initialize |
+| **During development** | Continue working normally with journal instructions active |
+| **Major design changes** | `/portfolio-journal` — Preserve and document |
+| **Research or feedback** | `/portfolio-journal` — Record findings |
+| **Project completion** | `/case-from-journals` — Generate case study |
+| **Editorial refinement** | `/case-refine` — Polish |
+| **Before publishing** | `/portfolio-journal` — Critique and benchmark |
+
+**You don't need to paste the entire quality prompt every time.** The skill already incorporates most of these standards. Short, natural instructions are sufficient for everyday use.
