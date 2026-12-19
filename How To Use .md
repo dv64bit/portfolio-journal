@@ -1,4 +1,43 @@
-# Portfolio Journal v7.3 — Prompt Cheat Sheet
+# Portfolio Journal v7.4 — Prompt Cheat Sheet
+
+## Keep new assets consistent with your portfolio
+
+With the Claude Code plugin use `/portfolio-journal:portfolio-consistency` and `/portfolio-journal:case-interaction`. In Codex use `$portfolio-consistency` and `$case-interaction`. Manual skill names are shown below.
+
+### Find drift without changing anything
+
+```text
+/portfolio-consistency
+Compare the homepage, checkout case and scheduling case at phone and
+desktop widths. Inspect captions, screenshot scale, typography, focus,
+section spacing and motion. Preserve deliberate product differences.
+Show me the exact pages and widths where something breaks. Review only.
+```
+
+### Make a before-and-after comparison interactive
+
+```text
+/case-interaction
+Use only the two existing renewal screenshots. Add an in-place switch
+after the pricing decision and keep a Both view. Align the screens at
+the same scale, preserve captions and verify keyboard, reduced motion
+and no-script use. Work in a draft and leave the originals untouched.
+```
+
+### Explain a state change
+
+```text
+/case-interaction
+Turn the existing approval states into a short, user-controlled walkthrough.
+Show who owns the task before and after approval. Allow rapid reversal.
+Do not invent a missing screen. Give me the working demo and replay checks.
+```
+
+### Fix a specific inconsistency
+
+> Repair only the mobile caption clipping you found. Check all other consumers of the shared caption style, rerender the affected pages, and report what changed. Keep the project-specific colors.
+
+Use `/case-art-direction` for the visual plan, `/case-assets` for general production, `/case-interaction` for behavior, `/case-visual-qa` for the integrated page and `/portfolio-consistency` for cross-page review. Each works independently. See [local measurement instructions](skills/portfolio-journal/references/render-checks.md).
 
 ## Decide what to feature
 
@@ -140,6 +179,8 @@ Install the skills together to resolve shared guidance. The examples use manual 
 | /case-audit | Review the draft as a recruiter and design lead. Show the weakest lines and supported revisions. |
 | /design-critique | Critique this multi-item editor and identify ambiguous targets and recovery risks. |
 | /case-storyboard | Propose distinct narratives for the same notes and choose one with a visual sequence. |
+| /portfolio-consistency | Compare shared styles across my portfolio. Keep intentional exceptions. |
+| /case-interaction | Build a reversible, keyboard-accessible demonstration with a static fallback. |
 | /portfolio-strategy | Choose two projects for a product design role and explain what each proves. |
 | /case-differentiation | Replace a generic opening with my strongest supported design decision. |
 | /case-evidence-audit | Trace the main claims and recover missing evidence from approved records. |
@@ -155,6 +196,8 @@ The visual skills can run individually. Art direction plans the placement. Asset
 | Choosing which projects to feature | `/portfolio-strategy` |
 | Giving one project a distinctive angle | `/case-differentiation` |
 | Verifying claims or locating missing proof | `/case-evidence-audit` |
+| Comparing visual conventions across pages | `/portfolio-consistency` |
+| Building a working comparison or walkthrough | `/case-interaction` |
 | Starting a new project | `/portfolio-journal` |
 | Redesigning an existing application | `/portfolio-journal` |
 | Recovering an undocumented project | `/portfolio-journal` |

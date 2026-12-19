@@ -1,4 +1,8 @@
-# Portfolio Journal v7.3
+# Portfolio Journal v7.4
+
+## Interactive storytelling and consistency
+
+Use case-interaction to build an accessible comparison or walkthrough. Use portfolio-consistency to compare matching components across pages and distinguish layout drift from intentional product differences. Both work without journal setup. Optional browser helpers require Playwright 1.48+ and Chromium.
 
 ## Choose and position your work
 
@@ -6,7 +10,7 @@ Use portfolio-strategy to decide which projects belong together, case-evidence-a
 
 ## Continue across sessions
 
-The toolkit includes 16 skills with [portfolio conventions and evidence follow-up](references/continuity.md) and a [ten-dimension quality review](references/review.md). Ask portfolio-journal to remember conventions in the destination portfolio, preserve options during design and revisit unanswered questions. Ask case-audit for the full review. Writing modes apply the checks privately.
+The toolkit includes 18 skills with [portfolio conventions and evidence follow-up](references/continuity.md) and a [ten-dimension quality review](references/review.md). Ask portfolio-journal to remember conventions in the destination portfolio, preserve options during design and revisit unanswered questions. Ask case-audit for the full review. Writing modes apply the checks privately.
 
 Existing journals work without migration. Update the installed skills. New memory stays in the private journal on this machine and is created only on a requested or authorized tracking write. Keep the journal out of deployments. A different machine needs access to the same authorized records.
 
@@ -35,6 +39,8 @@ Install the skills together to resolve shared guidance. The examples use manual 
 | /case-audit | Review the draft as a recruiter and design lead. Show the weakest lines and supported revisions. |
 | /design-critique | Critique this multi-item editor and identify ambiguous targets and recovery risks. |
 | /case-storyboard | Propose distinct narratives for the same notes and choose one with a visual sequence. |
+| /portfolio-consistency | Compare shared styles across my portfolio. Keep intentional exceptions. |
+| /case-interaction | Build a reversible, keyboard-accessible demonstration with a static fallback. |
 | /portfolio-strategy | Choose two projects for a product design role and explain what each proves. |
 | /case-differentiation | Replace a generic opening with my strongest supported design decision. |
 | /case-evidence-audit | Trace the main claims and recover missing evidence from approved records. |

@@ -1,5 +1,9 @@
 # Changes
 
+## 7.4.0
+- Compare rendered portfolio components across pages with portfolio-consistency and the optional offline comparison helper.
+- Build interactive demonstrations with case-interaction and a reusable keyboard-accessible sequence script.
+
 ## 7.3.0
 - Choose complementary projects with portfolio-strategy and sharpen a case with case-differentiation.
 - Check claims and locate missing proof with case-evidence-audit. The optional local helper inspects private collector packets without modifying sources.
