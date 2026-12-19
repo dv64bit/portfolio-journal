@@ -21,3 +21,5 @@ Identify the case, revision, expected user task, intended viewport, actual break
 ## Repair loop
 
 When requested, implement the smallest scoped repair, preserve established components and rerun the failed path plus neighboring layouts. Compare before and after at the same dimensions. Reopen any finding that persists. Provide a concise verdict with remaining risks and skipped environments. Save a private review only as directed in the shared handoff.
+
+For self-contained interactive drafts read ../portfolio-journal/references/verification.md and use the offline demo runner when available. Preserve a replayable check for each repaired failure in an authorized private location. Report skipped modes explicitly.

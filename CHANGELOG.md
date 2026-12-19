@@ -1,5 +1,10 @@
 # Changes
 
+## 7.1.0
+- Add opt-in, bounded web sampling with duplicate suppression, explicit demo markers and redirect checks. Browser helpers now require Playwright 1.48 or newer.
+- Check Android focus before and after capture, validate simulator identifiers and exercise both CLI contracts with fakes.
+- Add offline prototype checks and guidance for blind editorial reviews. For browser tests set JOURNAL_BROWSER_TEST=1 when running the Node tests, with JOURNAL_CHROMIUM set if needed.
+
 ## 7.0.0
 - Compare against verified published work with case-benchmark. Preserve attribution, project maturity and uncertainty.
 

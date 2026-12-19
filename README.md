@@ -1,4 +1,13 @@
-# Portfolio Journal v7.0
+# Portfolio Journal v7.1
+
+## Optional verification in 7.1
+
+- “Start a bounded sampling session for this verified local synthetic demo. Take ten samples 15 seconds apart. Review changed frames with me before indexing.” Requires an explicitly marked demo. Stop with Ctrl+C. The session samples a fresh page each time.
+- “Check the Android and iOS capture setup. Report actual simulator evidence separately from mocked checks.”
+- “Build and replay a keyboard, undo, reduced-motion and static fallback check for this self-contained interactive example.”
+- “Prepare an anonymous first-read evaluation of this case and keep the answer key separate. Leave human results pending.”
+
+See the [field checks](skills/portfolio-journal/references/verification.md). Browser helpers require Playwright 1.48+ and Chromium. No always-on recorder or external service is installed.
 
 <!-- extras -->
 ## Additional commands

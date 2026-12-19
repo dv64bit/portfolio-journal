@@ -30,7 +30,7 @@ Use the installed portfolio-journal skill and .portfolio-journal/workflow-v4.md,
  console.log('Initialized '+dir+' and checked '+args.join(', '))
 }
 function exec(bin,...argv){return run(bin,argv,{timeout:20000,maxBuffer:32*1024*1024})}
-async function web(url,size,selector){
+async function web(url,size,selector,watch=false){
  const u=new URL(url)
  check(['127.0.0.1','localhost','[::1]'].includes(u.hostname)&&['http:','https:'].includes(u.protocol)&&!u.username&&!u.password&&!u.search&&!u.hash,'Use a clean loopback URL')
  const [width,height]=size.split('x').map(Number)
@@ -40,22 +40,44 @@ async function web(url,size,selector){
  try{
   const p=await b.newPage({viewport:{width,height},serviceWorkers:'block'})
   const blocked=new Set()
-  await p.route('**/*',r=>{
-   let req=r.request()
-   if(new URL(req.url()).origin===u.origin&&['GET','HEAD'].includes(req.method()))return r.continue()
-   blocked.add(req.method());return r.abort()
+  const context=p.context()
+  check(context.routeWebSocket,'Update Playwright to 1.48+ to block sockets')
+  await context.routeWebSocket('**/*',ws=>ws.close())
+  await context.route('**/*',async r=>{
+   const req=r.request()
+   if(new URL(req.url()).origin!==u.origin||!['GET','HEAD'].includes(req.method())){
+    blocked.add(req.method())
+    return r.abort()
+   }
+   // Browser redirects can escape normal Playwright route interception.
+   try{
+    const res=await r.fetch({maxRedirects:0,timeout:12000})
+    if(res.status()>=300&&res.status()<400){
+     blocked.add('redirect')
+     return await r.abort()
+    }
+    await r.fulfill({response:res})
+   }catch{
+    blocked.add('network')
+    await r.abort().catch(()=>{})
+   }
   })
-  if(p.routeWebSocket)await p.routeWebSocket('**/*',ws=>ws.close())
   const response=await p.goto(url,{waitUntil:'load',timeout:15000})
   check(response?.ok()&&p.url()===u.href,'Failed navigation or unexpected redirect')
   await p.locator(selector).first().waitFor({state:'visible',timeout:8000})
   await p.evaluate(()=>document.fonts.ready)
+  if(watch){
+   check(await p.locator('[data-journal-demo="synthetic"]').count()>0,'Missing synthetic demo marker')
+   check(!blocked.size,'Blocked requests during sampling')
+  }
   if(blocked.size)console.warn('Requests blocked. Verify the render before use.')
-  return await p.screenshot({animations:'disabled',type:'png'})
+  const png=await p.screenshot({animations:'disabled',type:'png'})
+  check(!watch||(!blocked.size&&p.url()===u.href),'Preview changed during sampling')
+  return png
  }finally{await b.close()}
 }
-async function capture(){
- const [id,platform,target,size,selector]=args
+async function capture(params,session){
+ const [id,platform,target,size,selector]=params
  check(process.env.JOURNAL_SAFE_DEMO==='yes','Verify local synthetic data and a clean screen first. Set JOURNAL_SAFE_DEMO=yes for this command only.')
  check(/^[A-Za-z0-9][A-Za-z0-9_-]{1,79}$/.test(id||''),'Use a unique alphanumeric label with dashes')
  check(fs.existsSync(dir+'/brief.md'),'Initialize first')
@@ -64,30 +86,54 @@ async function capture(){
  check(!fs.existsSync(file),'Label already used')
  let png
  if(platform==='web'){
-  check(args.length===5,'web URL WIDTHxHEIGHT READY_SELECTOR')
-  png=await web(target,size,selector)
+  check(params.length===5,'web URL WIDTHxHEIGHT READY_SELECTOR')
+  png=await web(target,size,selector,!!session)
  }else if(platform==='android'){
   check(/^emulator-\d+$/.test(target)&&/^[\w.]+$/.test(size||''),'Specify emulator serial and package')
   const adb=(...a)=>exec('adb','-s',target,...a)
-  const focus=adb('shell','dumpsys','window','windows').toString().split('\n').find(l=>l.includes('mCurrentFocus='))
-  check(focus?.includes(' '+size+'/'),'Could not verify foreground package')
+  const foreground=()=>{
+   const focus=adb('shell','dumpsys','window','windows').toString().split('\n').find(l=>l.includes('mCurrentFocus='))
+   check(focus?.includes(' '+size+'/'),'Could not verify foreground package')
+  }
+  foreground()
   png=adb('exec-out','screencap','-p')
+  foreground()
  }else if(platform==='ios'){
-  check(/^[A-F0-9-]{36}$/i.test(target),'Specify a simulator UDID')
+  check(/^[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(target),'Specify a simulator UDID')
   const devices=JSON.parse(exec('xcrun','simctl','list','devices','booted','-j')).devices
   check(Object.values(devices).flat().some(d=>d.udid===target&&d.state==='Booted'),'Simulator not booted')
   png=exec('xcrun','simctl','io',target,'screenshot','--type=png','-')
  }else throw Error('Expected web, android or ios')
  check(png.length>32&&png.subarray(0,8).toString('hex')==='89504e470d0a1a0a','Invalid image')
+ const digest=require('node:crypto').createHash('sha256').update(png).digest('hex')
+ if(session?.previous===digest)return
+ if(session){
+  check(session.bytes+png.length<=80*1024*1024,'Session storage limit reached')
+  session.bytes+=png.length
+  session.previous=digest
+ }
  safe(dir+'/captures.jsonl')
  fs.writeFileSync(file,png,{flag:'wx',mode:0o600})
- fs.appendFileSync(dir+'/captures.jsonl',JSON.stringify({id,platform,at:new Date().toISOString(),width:png.readUInt32BE(16),height:png.readUInt32BE(20)})+'\n',{mode:0o600})
+ fs.appendFileSync(dir+'/captures.jsonl',JSON.stringify({id,platform,digest,...(session?{sample:session.label,viewport:size}:{}),at:new Date().toISOString(),width:png.readUInt32BE(16),height:png.readUInt32BE(20)})+'\n',{mode:0o600})
  console.log(file+' saved. Inspect and link in log.md.')
+}
+async function watch(){
+ const [label,url,size,selector,interval,count]=args
+ const bounded=(value,min,max)=>/^\d+$/.test(value)&&+value>=min&&+value<=max
+ check(args.length===6&&/^[A-Za-z0-9][A-Za-z0-9_-]{0,55}$/.test(label)&&bounded(interval,3,300)&&bounded(count,2,60),
+  'watch LABEL URL WIDTHxHEIGHT READY_SELECTOR SECONDS(3-300) SAMPLES(2-60)')
+ const session={label,bytes:0}
+ for(let i=1;i<=Number(count);i++){
+  if(i>1)await new Promise(resolve=>setTimeout(resolve,Number(interval)*1000))
+  await capture([label+'-'+String(i).padStart(3,'0'),'web',url,size,selector],session)
+ }
+ console.log('Sampling complete. Review candidates privately before indexing.')
 }
 async function main(){
  safe(dir)
  if(cmd==='init')return init()
- if(cmd==='capture')return capture()
- throw Error('Use init or capture. See SKILL.md.')
+ if(cmd==='capture')return capture(args)
+ if(cmd==='watch')return watch()
+ throw Error('Use init, watch or capture. See SKILL.md.')
 }
 main().catch(e=>{console.error(e.message);process.exitCode=1})
