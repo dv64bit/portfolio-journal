@@ -30,3 +30,23 @@ test('v4 initialization preserves user content, discovery works and examples do 
  assert.ok(packet.records.some(r=>r.text==='## D001 · Decision'))
  assert.ok(!packet.records.some(r=>r.ref.includes('workflow-v4.md')))
 })
+test('paired gallery preserves both originals and flags a changed image',t=>{
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'pj-gallery-'))
+ t.after(()=>fs.rmSync(root,{recursive:true,force:true}))
+ const run=(name,...args)=>execFileSync(process.execPath,[path.join(core,'scripts',name+'.cjs'),...args],{cwd:root,encoding:'utf8',stdio:'pipe'})
+ run('journal','init','CLAUDE.md')
+ const journal=path.join(root,'.portfolio-journal')
+ for(const [id,stage] of [['before','baseline'],['after','selected']]){
+  const file=path.join(core,'references/example/D002-'+id+'.png')
+  const meta={id,stage,flow:'Trial',state:'Price',platform:'web',setup:'phone',origin:'capture',version:id,caption:'Payment terms'}
+  run('assets','add',file,JSON.stringify(meta))
+  assert.deepEqual(fs.readFileSync(file),fs.readFileSync(path.join(journal,'assets',id+'.png')))
+  assert.throws(()=>run('assets','add',file,JSON.stringify(meta)),/ID already used/)
+ }
+ const gallery=()=>read(path.join(journal,'gallery.html'))
+ assert.match(gallery(),/Baseline and later design/)
+ fs.writeFileSync(path.join(journal,'assets/after.png'),'changed')
+ run('assets','gallery')
+ assert.match(gallery(),/Missing or changed/)
+ assert.doesNotMatch(gallery(),/Baseline and later design/)
+})
