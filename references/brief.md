@@ -1,0 +1,12 @@
+# Project brief · private
+- Project, dates, audience for the portfolio and target role
+- User, task, observed friction and source
+- My remit, collaborators, decision authority and AI contribution
+- Platforms, starting state, constraints, scope and exclusions
+- Success question, baseline, evidence source and review date
+- Confidentiality, asset permissions, approved storage and redaction needs
+- Local demo command, route or app ID, fixture, steps, ready signal, viewport or simulator, theme and language
+- Current milestone, unresolved questions and next check
+- Existing product, new feature, redesign or recovery per flow. Why now? What must stay intact?
+- Starting release, asset sources and gaps in baseline.md
+- Relevant research, if available, and what it influenced
