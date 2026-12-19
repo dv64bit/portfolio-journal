@@ -1,5 +1,8 @@
 # Changes
 
+## 7.0.0
+- Compare against verified published work with case-benchmark. Preserve attribution, project maturity and uncertainty.
+
 ## 6.0.0
 - Recover rationale with case-interview and check drafts with case-audit.
 - Review product behavior with design-critique and explore narrative alternatives with case-storyboard.

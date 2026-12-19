@@ -16,7 +16,15 @@ For writing, refinement, rewriting or case study benchmarking, read the installe
 - From journals discovers sources in scoped directories, reconciles all relevant phases and writes for a portfolio destination. Also use this as a source step if the user explicitly asks to edit with journals. Never add external material to an existing-only request.
 - For a critique apply Draft and review and show a concrete revision with reasons.
 
- Do not initialize a project or edit repository instructions for writing-only requests. For a new setup follow Adaptive kickoff. For ordinary design work resume the existing journal.
+For a focused request, read the corresponding sibling ../NAME/SKILL.md when installed. Use only the requested steps. A request for existing material only takes priority over external comparisons.
+
+- Recover rationale with case-interview. Review draft claims with case-audit. Review the product flow itself with design-critique.
+- Compare alternative story arcs with case-storyboard. Use case-benchmark for comparisons against published projects, and the internal review above for self-assessment.
+- Plan placement with case-art-direction, produce the requested visuals with case-assets, and inspect the rendered result with case-visual-qa. Pass source IDs and sharing limits along with the design choices.
+
+If a sibling is missing, apply the available core guidance, state any limitation and keep review-only requests read-only.
+
+Do not initialize a project or edit repository instructions for writing-only requests. For a new setup follow Adaptive kickoff. For ordinary design work resume the existing journal.
 
 ## Adaptive kickoff
 

@@ -59,3 +59,13 @@ test('all companion commands appear in the installation guides and prompt sheet'
   for(const name of names)assert.ok(text.includes('/'+name),guide+' missing '+name)
  }
 })
+test('plugin and journal route every specialist workflow',()=>{
+ const plugin=require('../.claude-plugin/plugin.json')
+ const marketplace=require('../.claude-plugin/marketplace.json')
+ assert.ok(marketplace.plugins.some(p=>p.name===plugin.name && p.source==='./'))
+ const router=read(path.join(core,'SKILL.md'))
+ for(const name of ['case-art-direction','case-assets','case-visual-qa','case-interview','case-audit','design-critique','case-storyboard','case-benchmark']){
+  assert.ok(router.includes(name),name)
+  assert.ok(fs.existsSync(path.join(skills,name,'SKILL.md')),name)
+ }
+})
