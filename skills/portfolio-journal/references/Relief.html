@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Relief — Who’s working Friday?</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172d2b;--teal:#045c51;--rust:#984321;--paper:#faf9f4;--line:#ced3c8}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 Arial,sans-serif}
+main,header,footer{max-width:1080px;margin:auto;padding:0 5%}
+header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header,footer{padding-block:24px;font-size:14px;border-bottom:1px solid var(--line)}
+header b{font-size:24px;letter-spacing:-1px}header span{font-size:13px;text-align:right}
+.logo{display:inline-block;background:var(--teal);color:white;border-radius:50%;width:29px;text-align:center;font:bold 20px/29px Georgia;margin-right:7px}
+h1,h2{font:normal clamp(36px,4.4vw,54px)/1.04 Georgia;letter-spacing:-.045em;text-wrap:balance;margin:14px 0 22px}
+h1{font-size:clamp(52px,8.5vw,100px);margin:20px 0 24px;line-height:.99}
+h1 em{color:var(--teal)}
+.intro{padding-top:55px}
+p{margin:0 0 19px;max-width:665px}p.lead{font:normal clamp(22px,2.6vw,30px)/1.32 Georgia;max-width:740px}
+.note,.label,dt,.over{font:bold 12px/1.45 Arial;letter-spacing:.11em;text-transform:uppercase;color:var(--teal)}
+dl{display:flex;gap:12px 40px;flex-wrap:wrap;border-top:1px solid var(--line);margin:32px 0 20px;padding-top:18px}dd{margin:4px 0;font-size:15px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+figure{margin:0;min-width:0}
+.visual{padding:26px 6% 35px;background:#e5e5dd;border-radius:18px;min-height:350px}
+.v2{background:#dce9df}
+.panel{background:white;color:#142d2b;border-radius:17px;box-shadow:0 8px 20px #15251e0c;max-width:360px;margin:21px auto 0;overflow:hidden;font-size:15px;line-height:1.4}
+.head{padding:13px 18px;background:var(--teal);color:white;font-weight:bold;letter-spacing:-.02em;font-size:19px}
+.avatar{border:1px solid #ffffff75;border-radius:50%;text-align:center;color:white;background:#ffffff20;width:27px;line-height:25px;font-size:12px}
+.content{padding:17px 19px 21px;min-height:242px}
+.receipt{font-size:14px;display:flex;align-items:center;gap:9px;color:#12604d}
+.tick{display:inline-block;background:#106447;color:white;border-radius:100%;height:19px;width:19px;font:bold 13px/19px Arial;text-align:center}
+h3{font-size:20px;letter-spacing:-.03em;line-height:1.2;margin:18px 0 12px}
+.shift,.empty{padding:13px;border:1px solid #dbe1db;border-radius:11px;min-height:112px}
+.empty{border-style:dashed;display:grid;place-items:center;color:#526763;font-size:14px}
+.shift b{font-size:16px;display:block;margin-bottom:5px}.status{display:inline-block;border-radius:5px;background:#ffeecc;color:#774008;font-weight:bold;padding:3px 7px;font-size:13px}
+.explain{margin-top:7px;font-size:14px}
+figcaption{font-size:15px;color:#415651;margin:13px 3px 0;line-height:1.48}
+section{margin:64px 0 30px}
+.byline{max-width:710px;font-size:15px;color:#405853;margin-top:18px}
+div.state{padding:clamp(20px,4vw,52px);border-radius:20px;background:#113b35;color:white;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px}
+.state .label{color:#a4dec9}
+.state .panel{width:100%;margin:0 auto}
+.state .content{min-height:242px}
+.state button{cursor:pointer;display:block;width:100%;font:inherit;font-size:17px;border:none;border-radius:10px;margin:5px 0;text-align:left;padding:12px;color:#fff;background:transparent}
+.state button:hover{background:#ffffff14}.state button[aria-pressed=true]{background:#d0e99f;color:#112e29}
+button:focus-visible{outline:3px solid #ffce7e;outline-offset:2px}
+button span{font-size:12px;display:inline-block;margin-right:11px;opacity:.86}
+#outcome{font-size:15px;line-height:1.5;min-height:70px;margin:14px 0 0;color:#e2f2e8}
+.state .status.done{background:#daf3db;color:#125642}
+footer{border-top:1px solid var(--line);color:#415651;align-items:baseline;margin-top:64px;line-height:1.5}
+footer p{max-width:720px;margin:0}
+.summary{max-width:710px;padding-left:22px;border-left:3px solid var(--teal);font:24px/1.38 Georgia;margin-bottom:23px}
+@media(max-width:740px){.split,div.state{grid-template-columns:1fr;gap:25px}.intro{padding-top:36px}section{margin-top:46px}.visual{min-height:auto;padding:20px 5% 25px}body{font-size:17px}.label{font-size:11px}dl{column-gap:22px}.state .panel{max-width:none}.state .content{min-height:220px}#outcome{min-height:auto}footer{display:block}header b{white-space:nowrap}header span{font-size:12px}.panel{max-width:400px}}
+@media print{body{font-size:12pt}section,.split,.state{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<header><b><i class="logo">r</i>Relief</b><span>Fictional case study &nbsp; / &nbsp; Mobile web prototype</span></header>
+<main>
+<div class="intro">
+<div class="note">Shift coverage for independent cafés</div>
+<h1>Who’s working <em>Friday?</em></h1>
+<p class="lead">When Sam asked for cover, Friday vanished from the schedule. Sam still had to show up. I kept it visible until a manager approved a replacement.</p>
+<dl><div><dt>My role</dt><dd>Interaction design &amp; copy</dd></div><div><dt>Team</dt><dd>PM, engineer &amp; me</dd></div><div><dt>Time</dt><dd>Two weeks</dd></div><div><dt>Status</dt><dd>Prototype only</dd></div></dl>
+</div>
+<div class="split">
+<figure><div class="visual">
+<div class="over">01 &nbsp; / &nbsp; Original flow</div>
+<div class="panel"><div class="head row">Relief <span class="avatar">S</span></div><div class="content"><div class="receipt"><span class="tick" aria-hidden="true">✓</span> Posted</div><h3>My shifts</h3><div class="empty">No upcoming shifts</div></div></div>
+</div><figcaption><b>After posting.</b> The check confirms the request. The empty schedule suggests Friday is free.</figcaption></figure>
+<figure><div class="visual v2">
+<div class="over">02 &nbsp; / &nbsp; Selected prototype</div>
+<div class="panel"><div class="head row">Relief <span class="avatar">S</span></div><div class="content"><div class="receipt"><span class="tick" aria-hidden="true">✓</span> Posted</div><h3>My shifts</h3><div class="shift"><b>Friday &nbsp; · &nbsp; 2–8 pm</b><span class="status">Cover requested</span><div class="explain">You’re still responsible.</div></div></div></div>
+</div><figcaption><b>At the same moment.</b> The request went through. The shift stays where Sam checks the time.</figcaption></figure></div>
+<section><div class="label">The first decision</div><h2>I kept the shift on the schedule</h2>
+<p>In a walkthrough of the original flow, three of five baristas said they could skip work as soon as they posted a request. Our PM wanted fewer last-minute calls to managers and suggested a stronger confirmation. It would reassure people that their request had gone through.</p>
+<p>I kept thinking about Sam opening the app hours later. The confirmation would be gone. The schedule would still be empty. I accepted a busier list so Sam could find out who was responsible without having to remember the receipt.</p>
+<p class="byline">I used an AI agent to scaffold clickable variants, chose the direction, wrote the interface copy and refined the screens in Figma.</p>
+</section>
+<section><div class="label">The second decision</div><h2>Jo volunteered. Was Sam off the hook?</h2>
+<p>My first attempt switched the label to “Covered” as soon as Jo volunteered. I wanted Sam to see the good news quickly. Then our engineer pointed out that a manager could still say no. I gave the offer its own state so the screen would reflect the existing approval rule.</p></section>
+<figure><div class="state">
+<div><div class="label" style="margin-bottom:14px">Explore the selected flow</div>
+<div role="group" aria-label="Show the shift at each stage">
+<button aria-pressed="false"><span>01</span>Sam posts a request</button>
+<button aria-pressed="true"><span>02</span>Jo volunteers</button>
+<button aria-pressed="false"><span>03</span>Manager approves</button></div>
+<p id="outcome" aria-live="polite">Jo has offered to help. Sam is still on the schedule while the manager decides.</p></div>
+<div class="panel"><div class="head row">Relief <span class="avatar">S</span></div><div class="content" aria-live="polite"><h3 id="location">My shifts</h3><div class="shift"><b>Friday &nbsp; · &nbsp; 2–8 pm</b><span id="stage" class="status">Awaiting approval</span><div id="message" class="explain">Jo volunteered. You’re still responsible.</div></div></div></div>
+</div>
+<figcaption>Approval moves the shift to request history and names Jo as the replacement. A decline leaves Friday with Sam. A retry action remained a Figma proposal.</figcaption></figure>
+<section><div class="label">What remained unclear</div><h2>One barista still thought Jo had taken over</h2>
+<p>In a separate walkthrough, four of five other baristas understood they still had to work while approval was pending. The fifth thought Jo was covering. Even with the pending label, an offer could still sound like a promise. We had asked different people about different moments, so I couldn’t estimate how much the design helped. We never measured calls to managers.</p>
+<div class="summary">I’d test the moment that shaped my first decision. What happens when someone comes back hours later?</div>
+<p>I’d ask baristas to reopen the schedule while approval is pending and talk me through Friday’s plans. If Jo’s name still makes the offer sound final, I’d put “You’re still responsible” first and test that wording, including with screen reader users. We didn’t evaluate screen readers in the sprint. If people know to show up but still want to call, I’d ask what only the manager can tell them.</p></section>
+</main>
+<footer><b>About this sample</b><p>The project, participants and findings are fictional. These interactive illustrations were built for this example. They show how to present a decision and its limits. They are not evidence from a live product.</p></footer>
+<script>
+const steps=[
+['My shifts','Cover requested','You’re still responsible.','The request has been posted. Sam is still due at work on Friday.'],
+['My shifts','Awaiting approval','Jo volunteered. You’re still responsible.','Jo has offered to help. Sam is still on the schedule while the manager decides.'],
+['Request history','Approved','Jo is covering this shift.','Sam can plan on having Friday off. The approval stays in request history.']]
+const buttons=[...document.querySelectorAll('button')]
+buttons.forEach((b,i)=>b.onclick=()=>{
+ buttons.forEach((item,j)=>item.setAttribute('aria-pressed',String(i===j)))
+ ;['location','stage','message','outcome'].forEach((key,j)=>document.getElementById(key).textContent=steps[i][j])
+ document.getElementById('stage').classList.toggle('done',i===2)
+})
+</script></html>

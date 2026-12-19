@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-journal",
+  "owner": { "name": "Darshan Verma" },
+  "plugins": [
+    {
+      "name": "portfolio-journal",
+      "source": "./",
+      "description": "Project memory for designers who iterate in code and refine in Figma."
+    }
+  ]
+}

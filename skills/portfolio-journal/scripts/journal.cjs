@@ -13,16 +13,17 @@ function init(){
  create(dir+'/brief.md',read(path.join(__dirname,'../references/brief.md')))
  create(dir+'/log.md','# Design history\n\nPrivate working notes. Append dated entries using the decision template.\n')
  create(dir+'/decision.md',read(path.join(__dirname,'../references/decision.md')))
- for(const name of ['baseline','start','catalog','writing']){
-  create(dir+'/'+name+'.md',read(path.join(__dirname,'../references/'+name+'.md')))
+ for(const name of ['baseline','start','catalog','writing','editor','review','research','cases','collection']){
+  const snapshot=['editor','review','writing','research','cases','collection'].includes(name) ? name+'-v4' : name
+  create(dir+'/'+snapshot+'.md',read(path.join(__dirname,'../references/'+name+'.md')))
  }
- create(dir+'/workflow-v2.md',read(path.join(__dirname,'../SKILL.md')))
+ create(dir+'/workflow-v4.md',read(path.join(__dirname,'../SKILL.md')))
  for(const f of new Set(args)){
   safe(f);create(f,'')
-  if(!read(f).includes('<!-- portfolio-journal:v2 -->'))fs.appendFileSync(f,`
-<!-- portfolio-journal:v2 -->
+  if(!read(f).includes('<!-- portfolio-journal:v4 -->'))fs.appendFileSync(f,`
+<!-- portfolio-journal:v4 -->
 ## Portfolio Journal · current workflow
-Use the installed portfolio-journal skill and .portfolio-journal/workflow-v2.md, superseding earlier journal instructions. At kickoff or first design task read start.md and brief.md in that folder. Check for an existing UI, why it is changing and any approved screenshots before editing. Ask only relevant gaps. Preserve the original separately in baseline.md and index images per catalog.md. For meaningful UI changes automatically capture outgoing and updated states on a verified local synthetic demo. Log decisions, alternatives, feedback, tradeoffs and gaps in log.md. Save relevant research with its actual source and timing. Competitor comparisons are optional. Rebuild the private gallery at milestones and before drafting. Skip unsafe images. Never invent intent, research or results. Keep the journal private and out of deployments and commits. If missing, use the installed skill to initialize it.
+Use the installed portfolio-journal skill and .portfolio-journal/workflow-v4.md, superseding earlier journal instructions. At kickoff or first design task read start.md and brief.md in that folder. Check for an existing UI, why it is changing and any approved screenshots before editing. Ask only relevant gaps. Preserve the original separately in baseline.md and index images per catalog.md. For meaningful UI changes automatically capture outgoing and updated states on a verified local synthetic demo. Log decisions, alternatives, feedback, tradeoffs and gaps in log.md. Save relevant research with its actual source and timing. Competitor comparisons are optional. Rebuild the private gallery at milestones and before drafting. Skip unsafe images. For existing or new case studies follow cases-v4.md and collection-v4.md as needed. For writing or critique, apply editor-v4.md and review-v4.md. Separate the public narrative from the private evidence audit. Never invent intent, research or results. Keep the journal private and out of deployments and commits. If missing, use the installed skill to initialize it.
 <!-- /portfolio-journal -->
 `)
  }

@@ -1,0 +1,8 @@
+{
+  "name": "portfolio-journal",
+  "version": "4.1.0",
+  "description": "Capture existing UI, before-and-after screenshots, design decisions and research during AI-assisted product design, then write, refine or rewrite portfolio case studies from the evidence.",
+  "author": { "name": "Darshan Verma" },
+  "repository": "https://github.com/dv64bit/portfolio-journal",
+  "keywords": ["design", "portfolio", "case-study", "screenshots", "decisions"]
+}

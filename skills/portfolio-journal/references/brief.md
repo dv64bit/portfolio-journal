@@ -10,3 +10,4 @@
 - Existing product, new feature, redesign or recovery per flow. Why now? What must stay intact?
 - Starting release, asset sources and gaps in baseline.md
 - Relevant research, if available, and what it influenced
+- Target role and audience, language, sample of the designer’s natural voice if supplied, and the one question the case study should help a reader answer.
