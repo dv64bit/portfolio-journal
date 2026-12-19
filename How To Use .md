@@ -1,4 +1,48 @@
-# Portfolio Journal v7.2 — Prompt Cheat Sheet
+# Portfolio Journal v7.3 — Prompt Cheat Sheet
+
+## Decide what to feature
+
+Use these independently or in sequence. For Claude Code plugin commands use `/portfolio-journal:portfolio-strategy`, `/portfolio-journal:case-differentiation` and `/portfolio-journal:case-evidence-audit`. In Codex use the same skill names with a dollar sign, for example `$portfolio-strategy`. The prompts below use manual Claude skill names.
+
+### I have six projects and room for two
+
+```text
+/portfolio-strategy
+Review the project summaries in ./cases for a senior product design role.
+I have room for two full stories. Recommend the order, the first figure
+each needs and what the second proves that the first cannot. Explain
+why you're holding the others back and what would change your mind.
+Keep anything without public clearance out of the public lineup.
+```
+
+### My case sounds like everyone else's
+
+```text
+/case-differentiation
+Read my checkout draft and its existing figures only. Find the decision
+that best demonstrates my judgment. Show me what to cut, a sharper card
+title, an opening and a caption. Keep the work labeled as a prototype.
+Leave the site unchanged.
+```
+
+### I lost some iterations while designing in code
+
+```text
+/case-evidence-audit
+Check this draft against the billing project journals in ../billing.
+Trace my claims about ownership, discarded options and outcomes.
+Find usable comparisons, flag changed files and separate evidence you
+recovered from evidence still missing. Give me safe wording for gaps.
+Do not change files or ask follow-up questions.
+```
+
+No journal? Try “Use only this case page and its screenshots. Which claims are visible, which need another source and which should I remove?”
+
+### Use the three together
+
+> Choose the strongest two projects for a UI role. Check the evidence behind each lead claim, reconsider the order if the evidence is weak, then give each project a distinct opening. Return the private reasoning and suggested copy separately. Don't publish anything.
+
+Use `/case-evidence-audit` for source verification and `/case-audit` for the complete editorial review. Use `/case-storyboard` to explore page sequences after choosing an angle.
 
 ## Pick up where you left off
 
@@ -96,6 +140,9 @@ Install the skills together to resolve shared guidance. The examples use manual 
 | /case-audit | Review the draft as a recruiter and design lead. Show the weakest lines and supported revisions. |
 | /design-critique | Critique this multi-item editor and identify ambiguous targets and recovery risks. |
 | /case-storyboard | Propose distinct narratives for the same notes and choose one with a visual sequence. |
+| /portfolio-strategy | Choose two projects for a product design role and explain what each proves. |
+| /case-differentiation | Replace a generic opening with my strongest supported design decision. |
+| /case-evidence-audit | Trace the main claims and recover missing evidence from approved records. |
 | /case-benchmark | Compare my work to relevant published cases. Give me sources and specific changes. |
 
 The visual skills can run individually. Art direction plans the placement. Asset production creates or integrates it. Visual QA checks the result in context and only changes files in repair mode. Keep private client files and working notes outside the deployed site. These examples assume access to the relevant local project.
@@ -105,6 +152,9 @@ The visual skills can run individually. Art direction plans the placement. Asset
 
 | Scenario | Command |
 | --- | --- |
+| Choosing which projects to feature | `/portfolio-strategy` |
+| Giving one project a distinctive angle | `/case-differentiation` |
+| Verifying claims or locating missing proof | `/case-evidence-audit` |
 | Starting a new project | `/portfolio-journal` |
 | Redesigning an existing application | `/portfolio-journal` |
 | Recovering an undocumented project | `/portfolio-journal` |

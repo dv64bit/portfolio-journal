@@ -43,9 +43,13 @@ test('paired gallery preserves both originals and flags a changed image',t=>{
   assert.deepEqual(fs.readFileSync(file),fs.readFileSync(path.join(journal,'assets',id+'.png')))
   assert.throws(()=>run('assets','add',file,JSON.stringify(meta)),/ID already used/)
  }
+ const audit=()=>require(path.join(core,'scripts/evidence.cjs'))(JSON.parse(run('collect','collect',journal)))
+ assert.equal(audit().comparisons[0].status,'inspect candidates')
  const gallery=()=>read(path.join(journal,'gallery.html'))
  assert.match(gallery(),/Baseline and later design/)
  fs.writeFileSync(path.join(journal,'assets/after.png'),'changed')
+ assert.equal(audit().exclude.length,1)
+ assert.equal(audit().comparisons[0].status,'no matching later state')
  run('assets','gallery')
  assert.match(gallery(),/Missing or changed/)
  assert.doesNotMatch(gallery(),/Baseline and later design/)
@@ -64,8 +68,26 @@ test('plugin and journal route every specialist workflow',()=>{
  const marketplace=require('../.claude-plugin/marketplace.json')
  assert.ok(marketplace.plugins.some(p=>p.name===plugin.name && p.source==='./'))
  const router=read(path.join(core,'SKILL.md'))
- for(const name of ['case-art-direction','case-assets','case-visual-qa','case-interview','case-audit','design-critique','case-storyboard','case-benchmark']){
+ for(const name of ['case-art-direction','case-assets','case-visual-qa','case-interview','case-audit','design-critique','case-storyboard','case-benchmark','portfolio-strategy','case-differentiation','case-evidence-audit']){
   assert.ok(router.includes(name),name)
   assert.ok(fs.existsSync(path.join(skills,name,'SKILL.md')),name)
  }
+})
+test('evidence review separates journals, detects identical assets and withholds incomplete setups',()=>{
+ const inspect=require(path.join(core,'scripts/evidence.cjs'))
+ const records=[]
+ function add(root,id,stage,pixels='390×620'){
+  const file='assets/'+id+'.png'
+  records.push({ref:root+'/assets/'+id+'.json',text:JSON.stringify({stage,pixels,flow:'test',state:'same',platform:'web',setup:'mobile'}),asset:{matches:true,file,expected:'hash'}})
+  records.push({ref:root+'/'+file,sha256:'hash'})
+ }
+ add('J01','a','baseline')
+ add('J02','b','selected')
+ const check=()=>inspect({private:true,records,warnings:[]})
+ assert.equal(check().comparisons.length,2)
+ add('J01','c','selected')
+ assert.equal(check().comparisons[0].status,'identical bytes')
+ add('J01','d','baseline','unknown')
+ assert.deepEqual(check().review,['J01/assets/d.json'])
+ assert.throws(()=>inspect({private:false,records,warnings:[]}))
 })

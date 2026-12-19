@@ -1,6 +1,6 @@
 ---
 name: portfolio-journal
-description: Remember portfolio conventions, track missing rationale, evaluate case quality, capture design evidence, refine or rewrite existing portfolio case studies using available assets, write new product and UI/UX case studies and reconcile multiple project journals. Use at kickoff, before replacing UI, after feedback, for web or native iterations, Figma refinement, past-project recovery, milestone reviews and case study drafts.
+description: Select portfolio projects, identify distinctive decisions, verify case evidence, remember portfolio conventions, track missing rationale, evaluate case quality, capture design evidence, refine or rewrite existing portfolio case studies using available assets, write new product and UI/UX case studies and reconcile multiple project journals. Use at kickoff, before replacing UI, after feedback, for web or native iterations, Figma refinement, past-project recovery, milestone reviews and case study drafts.
 ---
 
 # Portfolio journal
@@ -10,6 +10,11 @@ Help the designer remember consequential choices without interrupting their buil
 For portfolio memory, active evidence collection or a return visit read references/continuity.md. Check the appropriate journal on resume, preserve decisions before replacing UI and close gaps without repeatedly questioning the designer. For a quality review use the ten dimensions in references/review.md. Apply these internally while writing. Keep review notes out of the public story.
 
 ## Choose the task
+
+For a selection or evidence request, route to the matching sibling skill before drafting. Read references/selection.md for shared scope and fallback guidance.
+- Use portfolio-strategy for the order, coverage and eligibility of projects.
+- Use case-differentiation for the strongest supported angle and opening of one case.
+- Use case-evidence-audit for claim tracing and recovering missing proof. Use case-audit for general editorial critique.
 
 For writing, refinement, rewriting or case study benchmarking, read the installed references/cases.md and apply its relevant review, including the interaction study guidance when applicable. Route naturally or honor an explicit mode. The same modes work here even without the sibling slash commands.
 - Refine preserves structure and voice.

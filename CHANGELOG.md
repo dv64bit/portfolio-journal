@@ -1,5 +1,9 @@
 # Changes
 
+## 7.3.0
+- Choose complementary projects with portfolio-strategy and sharpen a case with case-differentiation.
+- Check claims and locate missing proof with case-evidence-audit. The optional local helper inspects private collector packets without modifying sources.
+
 ## 7.2.0
 - Remember portfolio defaults and case exceptions in a private journal, with revision history and source change checks.
 - Review unprocessed captures and track missing rationale without repeating deferred questions.

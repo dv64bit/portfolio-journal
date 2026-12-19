@@ -1,8 +1,12 @@
-# Portfolio Journal v7.2
+# Portfolio Journal v7.3
+
+## Choose and position your work
+
+Use portfolio-strategy to decide which projects belong together, case-evidence-audit to check the support for your claims, and case-differentiation to turn a specific design choice into a strong opening. Each can work on its own with existing material. No journal setup is required.
 
 ## Continue across sessions
 
-The existing 13 skills now share [portfolio conventions and evidence follow-up](references/continuity.md) and a [ten-dimension quality review](references/review.md). Ask portfolio-journal to remember conventions in the destination portfolio, preserve options during design and revisit unanswered questions. Ask case-audit for the full review. Writing modes apply the checks privately.
+The toolkit includes 16 skills with [portfolio conventions and evidence follow-up](references/continuity.md) and a [ten-dimension quality review](references/review.md). Ask portfolio-journal to remember conventions in the destination portfolio, preserve options during design and revisit unanswered questions. Ask case-audit for the full review. Writing modes apply the checks privately.
 
 Existing journals work without migration. Update the installed skills. New memory stays in the private journal on this machine and is created only on a requested or authorized tracking write. Keep the journal out of deployments. A different machine needs access to the same authorized records.
 
@@ -31,6 +35,9 @@ Install the skills together to resolve shared guidance. The examples use manual 
 | /case-audit | Review the draft as a recruiter and design lead. Show the weakest lines and supported revisions. |
 | /design-critique | Critique this multi-item editor and identify ambiguous targets and recovery risks. |
 | /case-storyboard | Propose distinct narratives for the same notes and choose one with a visual sequence. |
+| /portfolio-strategy | Choose two projects for a product design role and explain what each proves. |
+| /case-differentiation | Replace a generic opening with my strongest supported design decision. |
+| /case-evidence-audit | Trace the main claims and recover missing evidence from approved records. |
 | /case-benchmark | Compare my work to relevant published cases. Give me sources and specific changes. |
 
 The visual skills can run individually. Art direction plans the placement. Asset production creates or integrates it. Visual QA checks the result in context and only changes files in repair mode. Keep private client files and working notes outside the deployed site. These examples assume access to the relevant local project.
