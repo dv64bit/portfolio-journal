@@ -50,3 +50,12 @@ test('paired gallery preserves both originals and flags a changed image',t=>{
  assert.match(gallery(),/Missing or changed/)
  assert.doesNotMatch(gallery(),/Baseline and later design/)
 })
+test('all companion commands appear in the installation guides and prompt sheet',()=>{
+ const names=fs.readdirSync(skills).filter(n=>n!=='portfolio-journal' && fs.statSync(path.join(skills,n)).isDirectory())
+ const version=require('../.claude-plugin/plugin.json').version.split('.').slice(0,2).join('.')
+ for(const guide of ['README.md','How To Use .md','skills/portfolio-journal/README.md']){
+  const text=read(path.join(skills,'..',guide))
+  assert.ok(text.startsWith('# Portfolio Journal v'+version),guide)
+  for(const name of names)assert.ok(text.includes('/'+name),guide+' missing '+name)
+ }
+})

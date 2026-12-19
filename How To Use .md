@@ -1,4 +1,4 @@
-# Portfolio Journal v5.0 — Prompt Cheat Sheet
+# Portfolio Journal v6.0 — Prompt Cheat Sheet
 
 <!-- extras -->
 ## Additional commands
@@ -10,6 +10,10 @@ Install the skills together to resolve shared guidance. The examples use manual 
 | /case-art-direction | Plan my visual direction using the current page and existing assets. Leave the site unchanged. |
 | /case-assets | Add an accessible fallback for the demo between the comparison and results. Preserve the original. |
 | /case-visual-qa | Review this rendered page on phone and desktop. Report issues first. Only implement fixes if asked. |
+| /case-interview | Help me recover why I chose this version. Ask one question at a time. |
+| /case-audit | Review the draft as a recruiter and design lead. Show the weakest lines and supported revisions. |
+| /design-critique | Critique this multi-item editor and identify ambiguous targets and recovery risks. |
+| /case-storyboard | Propose distinct narratives for the same notes and choose one with a visual sequence. |
 
 The visual skills can run individually. Art direction plans the placement. Asset production creates or integrates it. Visual QA checks the result in context and only changes files in repair mode. Keep private client files and working notes outside the deployed site. These examples assume access to the relevant local project.
 
