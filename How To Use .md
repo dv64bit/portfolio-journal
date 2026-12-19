@@ -1,5 +1,19 @@
-# Portfolio Journal v4.1 — Prompt Cheat Sheet
+# Portfolio Journal v5.0 — Prompt Cheat Sheet
 
+<!-- extras -->
+## Additional commands
+
+Install the skills together to resolve shared guidance. The examples use manual skill names. For the Claude Code plugin use `/portfolio-journal:COMMAND`, for example `/portfolio-journal:case-assets`. In Codex use `$case-assets` or the corresponding skill name. Existing v4 journals remain compatible.
+
+| Command | Example request |
+| --- | --- |
+| /case-art-direction | Plan my visual direction using the current page and existing assets. Leave the site unchanged. |
+| /case-assets | Add an accessible fallback for the demo between the comparison and results. Preserve the original. |
+| /case-visual-qa | Review this rendered page on phone and desktop. Report issues first. Only implement fixes if asked. |
+
+The visual skills can run individually. Art direction plans the placement. Asset production creates or integrates it. Visual QA checks the result in context and only changes files in repair mode. Keep private client files and working notes outside the deployed site. These examples assume access to the relevant local project.
+
+<!-- end extras -->
 ## 1. Which skill should I use?
 
 | Scenario | Command |

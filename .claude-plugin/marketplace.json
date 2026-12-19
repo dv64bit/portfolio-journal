@@ -1,11 +1,16 @@
 {
   "name": "portfolio-journal",
-  "owner": { "name": "Darshan Verma" },
+  "owner": {
+    "name": "Darshan Verma"
+  },
   "plugins": [
     {
       "name": "portfolio-journal",
       "source": "./",
       "description": "Project memory for designers who iterate in code and refine in Figma."
     }
-  ]
+  ],
+  "metadata": {
+    "description": "Portfolio Journal for product and UI/UX designers."
+  }
 }

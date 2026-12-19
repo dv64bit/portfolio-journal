@@ -1,16 +1,30 @@
-# Portfolio Journal v4.1
+# Portfolio Journal v5.0
 
+<!-- extras -->
+## Additional commands
+
+Install the skills together to resolve shared guidance. The examples use manual skill names. For the Claude Code plugin use `/portfolio-journal:COMMAND`, for example `/portfolio-journal:case-assets`. In Codex use `$case-assets` or the corresponding skill name. Existing v4 journals remain compatible.
+
+| Command | Example request |
+| --- | --- |
+| /case-art-direction | Plan my visual direction using the current page and existing assets. Leave the site unchanged. |
+| /case-assets | Add an accessible fallback for the demo between the comparison and results. Preserve the original. |
+| /case-visual-qa | Review this rendered page on phone and desktop. Report issues first. Only implement fixes if asked. |
+
+The visual skills can run individually. Art direction plans the placement. Asset production creates or integrates it. Visual QA checks the result in context and only changes files in repair mode. Keep private client files and working notes outside the deployed site. These examples assume access to the relevant local project.
+
+<!-- end extras -->
 For Claude Code, Codex and agents that support local skills. The agent handles discovery, editorial judgment and integration during active sessions. The scripts work locally without a model API, but do not write a case study on their own.
 
-## What’s new in 4.1
+## Existing v4.1 workflows
 
 The four writing modes share a review for multi-screen interactions, proposed alternatives, screenshot placement and task comparisons. Ask for a benchmark when helpful. The review keeps estimated action counts separate from observed usability. This release uses the same v4 journal format. Existing v4 projects can keep their journals unchanged. Use the installed skill for the latest editorial guidance.
 
 ## Install or upgrade
 
-Open the downloaded bundle. Copy the five folders inside skills/ side by side into ~/.claude/skills/ for Claude Code, ~/.agents/skills/ for Codex, or your agent's supported project skills directory. For a single Claude Code project use .claude/skills/. Each skill folder should directly contain SKILL.md. Keep portfolio-journal beside its four companion skills. You can also install only portfolio-journal and ask for the same modes in plain language. Reopen the agent to discover commands.
+Open the downloaded bundle. Copy the skill folders inside skills/ side by side into ~/.claude/skills/ for Claude Code, ~/.agents/skills/ for Codex, or your agent's supported project skills directory. For a single Claude Code project use .claude/skills/. Each skill folder should directly contain SKILL.md. Keep portfolio-journal beside its companion skills. You can also install only portfolio-journal and ask for the original four writing modes in plain language. Reopen the agent to discover commands.
 
-If upgrading, preserve custom edits and replace the installed skill files. Leave any .portfolio-journal/ project data in place. To continue active tracking, ask “/portfolio-journal upgrade this project's existing journal to v4.1 and preserve my records.” Setup appends a versioned rule and retains earlier notes. No project setup is needed to edit or write.
+If upgrading, preserve custom edits and replace the installed skill files. Leave any .portfolio-journal/ project data in place. To continue active tracking, ask “/portfolio-journal upgrade this project's existing journal to v4 and preserve my records.” Setup appends a versioned rule and retains earlier notes. No project setup is needed to edit or write.
 
 ## Pick one starting point
 

@@ -1,24 +1,38 @@
-# Portfolio Journal v4.1
+# Portfolio Journal v5.0
 
+<!-- extras -->
+## Additional commands
+
+Install the skills together to resolve shared guidance. The examples use manual skill names. For the Claude Code plugin use `/portfolio-journal:COMMAND`, for example `/portfolio-journal:case-assets`. In Codex use `$case-assets` or the corresponding skill name. Existing v4 journals remain compatible.
+
+| Command | Example request |
+| --- | --- |
+| /case-art-direction | Plan my visual direction using the current page and existing assets. Leave the site unchanged. |
+| /case-assets | Add an accessible fallback for the demo between the comparison and results. Preserve the original. |
+| /case-visual-qa | Review this rendered page on phone and desktop. Report issues first. Only implement fixes if asked. |
+
+The visual skills can run individually. Art direction plans the placement. Asset production creates or integrates it. Visual QA checks the result in context and only changes files in repair mode. Keep private client files and working notes outside the deployed site. These examples assume access to the relevant local project.
+
+<!-- end extras -->
 For Claude Code, Codex and agents that support local skills. The agent handles discovery, editorial judgment and integration during active sessions. The scripts work locally without a model API, but do not write a case study on their own.
 
-## What’s new in 4.1
+## Existing v4.1 workflows
 
 The four writing modes share a review for multi-screen interactions, proposed alternatives, screenshot placement and task comparisons. Ask for a benchmark when helpful. The review keeps estimated action counts separate from observed usability. This release uses the same v4 journal format. Existing v4 projects can keep their journals unchanged. Use the installed skill for the latest editorial guidance.
 
 ## Install or upgrade
 
-In Claude Code, install all five skills as a plugin from this repository:
+In Claude Code, install all skills as a plugin from this repository:
 
 ```text
 /plugin install portfolio-journal --marketplace dv64bit/portfolio-journal
 ```
 
-On older Claude Code versions run `/plugin marketplace add dv64bit/portfolio-journal` first, then `/plugin install portfolio-journal@portfolio-journal`. To update an installed plugin run `/plugin marketplace update portfolio-journal`. Plugin skills are namespaced, so the commands below become /portfolio-journal:case-refine, /portfolio-journal:portfolio-journal and so on. Remove any copied skill folders from ~/.claude/skills/ so only one version loads.
+On older Claude Code versions run `/plugin marketplace add dv64bit/portfolio-journal` first, then `/plugin install portfolio-journal@portfolio-journal`. To update this plugin from a shell run `claude plugin update portfolio-journal@portfolio-journal`. Plugin skills are namespaced, so the commands below become /portfolio-journal:case-refine, /portfolio-journal:portfolio-journal and so on. Remove any copied skill folders from ~/.claude/skills/ so only one version loads.
 
-To install without the plugin system, copy the five folders inside skills/ side by side into ~/.claude/skills/ for Claude Code, ~/.agents/skills/ for Codex, or your agent's supported project skills directory. For a single Claude Code project use .claude/skills/. Each skill folder should directly contain SKILL.md. Keep portfolio-journal beside its four companion skills. You can also install only portfolio-journal and ask for the same modes in plain language. Reopen the agent to discover commands.
+To install without the plugin system, copy the skill folders inside skills/ side by side into ~/.claude/skills/ for Claude Code, ~/.agents/skills/ for Codex, or your agent's supported project skills directory. For a single Claude Code project use .claude/skills/. Each skill folder should directly contain SKILL.md. Keep portfolio-journal beside its companion skills. You can also install only portfolio-journal and ask for the original four writing modes in plain language. Reopen the agent to discover commands.
 
-If upgrading, preserve custom edits and replace the installed skill files. Leave any .portfolio-journal/ project data in place. To continue active tracking, ask “/portfolio-journal upgrade this project's existing journal to v4.1 and preserve my records.” Setup appends a versioned rule and retains earlier notes. No project setup is needed to edit or write.
+If upgrading, preserve custom edits and replace the installed skill files. Leave any .portfolio-journal/ project data in place. To continue active tracking, ask “/portfolio-journal upgrade this project's existing journal to v4 and preserve my records.” Setup appends a versioned rule and retains earlier notes. No project setup is needed to edit or write.
 
 ## Pick one starting point
 
@@ -30,25 +44,25 @@ If upgrading, preserve custom edits and replace the installed skill files. Leave
 | /case-from-journals | Write the Fieldnotes case from all its journal phases under @products/fieldnotes and @portfolio. Use the portfolio's draft format. Keep other products out. |
 | /portfolio-journal | Start tracking this project in CLAUDE.md. Preserve existing UI, decisions and safe screenshots as I work. |
 
-Replace the examples with real paths or a readable URL. If all material lives in a portfolio directory, give only that directory and the project name. If the product journal is elsewhere, include its location too. Discovery cannot retrieve files absent from the authorized workspace. No automatic publishing. For other agents use their native skill syntax or reference the relevant SKILL.md. See references/cases.md and references/collection.md for details.
+Replace the examples with real paths or a readable URL. If all material lives in a portfolio directory, give only that directory and the project name. If the product journal is elsewhere, include its location too. Discovery cannot retrieve files absent from the authorized workspace. No automatic publishing. For other agents use their native skill syntax or reference the relevant SKILL.md. See skills/portfolio-journal/references/cases.md and skills/portfolio-journal/references/collection.md for details.
 
 ## Writing and critique
 
 - Draft from existing material without setting up a journal. Ask “Use the attached project notes to write a case study for a senior product designer. Keep the business goal separate from observed outcomes. Give me the public copy and a private evidence review.”
 - For UI/UX roles, ask “Show how the interaction behaves across states. Pick the visual sequence, write captions and tell me which missing image would make the biggest difference.”
-- For editing, ask “Critique this like a skeptical design lead. Identify the least defensible claim and rewrite it using the evidence.” The skill uses references/editor.md and review.md to plan, draft and revise. A thin project may merit a short breakdown instead of a full case study.
-- Open references/Relief.html for a fictional worked example. The illustrations were made for the sample. They are not original research or real product assets.
+- For editing, ask “Critique this like a skeptical design lead. Identify the least defensible claim and rewrite it using the evidence.” The skill uses skills/portfolio-journal/references/editor.md and review.md to plan, draft and revise. A thin project may merit a short breakdown instead of a full case study.
+- Open skills/portfolio-journal/references/Relief.html for a fictional worked example. The illustrations were made for the sample. They are not original research or real product assets.
 
 ## Capture and organization
 
-- The agent adapts kickoff to the project. See references/start.md for example questions.
+- The agent adapts kickoff to the project. See skills/portfolio-journal/references/start.md for example questions.
 - Existing product screens stay separate from iteration screenshots. Ask “Show the original checkout beside the last shipped checkout, and flag anything missing.” Open .portfolio-journal/gallery.html to browse privately. The gallery uses relative paths, so keep assets/ next to it. The included Sample-gallery.html is a self-contained fictional example.
 - Research is optional. Tell the agent what you learned, paste a permitted source, or request a task-specific comparison. A comparison added later stays labeled as retrospective.
-- Running init only creates templates and project instructions. The instructed agent handles discovery, capture, indexing and writing during work sessions. See references/catalog.md for manual commands.
+- Running init only creates templates and project instructions. The instructed agent handles discovery, capture, indexing and writing during work sessions. See skills/portfolio-journal/references/catalog.md for manual commands.
 
 ## Portable project rule
 
-Use portfolio-journal/SKILL.md for design work. Read the private brief and recent decisions at the start of a task. At kickoff follow references/start.md, preserve existing UI and index approved screenshots per references/catalog.md. Record optional research with its actual timing. Retrieve matching assets from the private gallery when drafting. Before replacing a significant UI state, capture the outgoing version automatically on a verified local synthetic preview. Save the same state after editing. Log the source of feedback, alternatives and their strengths, who chose what, why, tradeoff, evidence and unknowns. Keep the journal private. Skip unsafe captures. Ask about missing motives instead of inventing them. Review evidence at milestones. Apply the role-specific editor and private review when writing.
+Use skills/portfolio-journal/SKILL.md for design work. Read the private brief and recent decisions at the start of a task. At kickoff follow skills/portfolio-journal/references/start.md, preserve existing UI and index approved screenshots per skills/portfolio-journal/references/catalog.md. Record optional research with its actual timing. Retrieve matching assets from the private gallery when drafting. Before replacing a significant UI state, capture the outgoing version automatically on a verified local synthetic preview. Save the same state after editing. Log the source of feedback, alternatives and their strengths, who chose what, why, tradeoff, evidence and unknowns. Keep the journal private. Skip unsafe captures. Ask about missing motives instead of inventing them. Review evidence at milestones. Apply the role-specific editor and private review when writing.
 
 ## Prompts for later
 
@@ -64,4 +78,4 @@ Node 18+ runs scripts/journal.cjs. No dependencies for init. Web capture require
 
 Setup appends a marked rule in each selected instruction file and an ignore line to .gitignore. Private .portfolio-journal/ contains brief.md, log.md, decision.md, workflow-v4.md, baseline.md, catalog.md, start.md, writing-v4.md, editor-v4.md, review-v4.md and research-v4.md and, after capture, images/ and captures.jsonl. Init preserves existing files, including the workflow snapshot. Review that snapshot after upgrading. Git ignore does not encrypt files or exclude them from backups, dev servers or deployments. Keep approved private backups. To disable, remove the marked rule from each instruction file and retain the ignore line while notes remain.
 
-See references/example/example.md for an illustrated example and the accompanying research guide for the sources.
+See skills/portfolio-journal/references/example/example.md for an illustrated example and the accompanying research guide for the sources.
