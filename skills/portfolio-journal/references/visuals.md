@@ -21,3 +21,5 @@ Use asset-plan.md or an equivalent table. For each visual supply the following i
 Record derivatives separately from originals in asset-manifest.json when saving. Use an array of objects with slot, sourceIds, file, method, provenance, permission, placement, caption, alternative and checks. Keep private paths out of public output. Append revisions or update the exact existing slot and retain previous versions. Generated presentation files must not masquerade as original catalog screenshots.
 
 Use visual-review.md for tested build, widths, findings, before and after evidence, residual issues and checks not run. These files are optional for standalone work. No publishing or uploads. Keep the full handoff private even if individual assets are approved.
+
+Specify fallbacks as precisely as primary assets. Name the activation condition, inside or outside the embed, element to replace, type style, width, natural or fixed height and phone order. A one-line fallback should not inherit a full demo’s reserved height.
