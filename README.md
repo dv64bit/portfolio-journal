@@ -1,5 +1,7 @@
 # Portfolio Journal v7.6
 
+[Release audit and test coverage](docs/audit-7.6.1.md) · [Worked case study](tests/case-study/benchmark.md)
+
 ## Start with the task
 
 - Capture a design change with `/portfolio-journal`.
@@ -7,7 +9,7 @@
 - Use `/case-write` for a brief and `/case-from-journals` for existing project records.
 - Review the result with `/case-audit`. For source verification use `/case-evidence-audit`.
 
-[Read a worked case and its editorial benchmark](tests/case-study/benchmark.md) · [Browse the prompt guide](How%20To%20Use%20.md)
+[Browse the prompt guide](How%20To%20Use%20.md)
 
 ## Review the portfolio and prepare for a role
 
