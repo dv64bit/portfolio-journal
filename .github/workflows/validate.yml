@@ -1,0 +1,27 @@
+name: Validate Portfolio Journal
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'skills/**'
+      - 'tests/**'
+      - '.claude-plugin/**'
+      - '.github/workflows/validate.yml'
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run Node tests with browser fixtures
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pj" --no-audit --no-fund --ignore-scripts playwright@1.55.1
+          export NODE_PATH="$RUNNER_TEMP/pj/node_modules"
+          export JOURNAL_CHROMIUM="$(command -v google-chrome)"
+          export JOURNAL_BROWSER_TEST=1
+          node --test --test-concurrency=1 tests/*.test.cjs

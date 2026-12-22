@@ -8,8 +8,9 @@ const read=f=>fs.readFileSync(f,'utf8')
 test('skills have matching names, descriptions and locally resolvable shared references',()=>{
  for(const dir of fs.readdirSync(skills,{withFileTypes:true}).filter(d=>d.isDirectory())){
   const s=read(path.join(skills,dir.name,'SKILL.md'))
+  for(const [_,name] of s.matchAll(/\.\.\/([\w-]+)\/SKILL\.md/g))assert.ok(fs.existsSync(path.join(skills,name,'SKILL.md')),name)
   assert.equal(s.match(/^---\r?\nname: ([\w-]+)\r?\ndescription: .+\r?\n---/)?.[1],dir.name)
-  for(const [_,file] of s.matchAll(/references\/([\w-]+\.md)/g))assert.ok(fs.existsSync(path.join(core,'references',file)),file)
+  for(const [_,file] of s.matchAll(/(?:^|[^\w-])references\/([\w-]+\.md)/g))assert.ok(fs.existsSync(path.join(core,'references',file)),file)
  }
 })
 test('v4 initialization preserves user content, discovery works and examples do not enter the packet',t=>{
