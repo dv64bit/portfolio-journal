@@ -1,5 +1,9 @@
 # Changes
 
+## 7.6.0
+- Review the full reader journey with portfolio-review and create role-specific variants with portfolio-tailor.
+- Search six prior research entries and maintain a private, dated library with portfolio-references. Verification is on demand.
+
 ## 7.5.0
 - Adapt tone with design-voice, shorten case studies with case-compress and prepare interviews with case-presentation.
 - Add a local HTML deck builder with a separate private guide, speaking budget validation and synthetic tests.

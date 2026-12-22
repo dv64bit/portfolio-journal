@@ -1,0 +1,105 @@
+[
+  {
+    "author": "Olivia Truong",
+    "title": "Universe Dashboard",
+    "url": "https://oliviatruong.com/universe-dashboard",
+    "tags": [
+      "dashboard",
+      "data visualization",
+      "prioritization",
+      "engineering scope"
+    ],
+    "observation": "A buyer location map became a list under engineering constraints.",
+    "lesson": "Pair the costly option with the simpler one and explain which task survived.",
+    "limit": "Any loss of geographic pattern recognition is a hypothesis.",
+    "status": "prior",
+    "checked": null,
+    "source": "Portfolio Journal Research-guide.html"
+  },
+  {
+    "author": "Jessica Goldman",
+    "title": "Gusto",
+    "url": "https://www.jessicagoldmandesign.com/gusto",
+    "tags": [
+      "SaaS",
+      "onboarding",
+      "research",
+      "conversion"
+    ],
+    "observation": "A diary study informed greater prominence for an explanation of the product alongside signup.",
+    "lesson": "Show how research changed the first action available to readers.",
+    "limit": "The reported conversion change covered a round of tests.",
+    "status": "prior",
+    "checked": null,
+    "source": "Portfolio Journal Research-guide.html"
+  },
+  {
+    "author": "Jessica Goldman",
+    "title": "Therabody mini cart",
+    "url": "https://www.jessicagoldmandesign.com/therabody-cart",
+    "tags": [
+      "commerce",
+      "redesign",
+      "error prevention",
+      "interaction design"
+    ],
+    "observation": "Closing the cart and removing a product could be confused. The author describes changing the two controls.",
+    "lesson": "Show the same cart twice with both competing actions visible.",
+    "limit": "Exact post-launch metrics were unavailable in the reviewed material.",
+    "status": "prior",
+    "checked": null,
+    "source": "Portfolio Journal Research-guide.html"
+  },
+  {
+    "author": "Siddhartha Gudipati",
+    "title": "TV Compose",
+    "url": "https://websiddu.com/work/tv-compose-and-design-for-tv",
+    "tags": [
+      "TV",
+      "design systems",
+      "focus",
+      "interaction design",
+      "collaboration"
+    ],
+    "observation": "Partner feedback affected tab focus and selection on TV.",
+    "lesson": "Explain the input method and show focus and selection as separate states.",
+    "limit": "Adoption alone cannot demonstrate user satisfaction.",
+    "status": "prior",
+    "checked": null,
+    "source": "Portfolio Journal Research-guide.html"
+  },
+  {
+    "author": "Olivia Truong",
+    "title": "Tariff Guide",
+    "url": "https://oliviatruong.com/tariff",
+    "tags": [
+      "AI",
+      "motion",
+      "waiting state",
+      "prototyping"
+    ],
+    "observation": "Background changes during processing were intended to reassure merchants.",
+    "lesson": "Pair the waiting state with the uncertainty it addresses.",
+    "limit": "The intent does not establish that merchants felt reassured.",
+    "status": "prior",
+    "checked": null,
+    "source": "Portfolio Journal Research-guide.html"
+  },
+  {
+    "author": "Jessica Goldman",
+    "title": "Athletes Untapped",
+    "url": "https://www.jessicagoldmandesign.com/athletes-untapped",
+    "tags": [
+      "marketplace",
+      "pricing",
+      "filters",
+      "prioritization"
+    ],
+    "observation": "The case distinguishes pricing work from filters deferred for lack of underlying support.",
+    "lesson": "Explain the condition that would make a deferred option feasible.",
+    "limit": "Several changes preceded the reported conversion result.",
+    "status": "prior",
+    "checked": null,
+    "source": "Portfolio Journal Research-guide.html"
+  }
+]

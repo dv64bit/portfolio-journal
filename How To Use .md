@@ -1,4 +1,47 @@
-# Portfolio Journal v7.5 — Prompt Cheat Sheet
+# Portfolio Journal v7.6 — Prompt Cheat Sheet
+
+## Review, tailor and research
+
+For the Claude Code plugin use `/portfolio-journal:portfolio-review`, `/portfolio-journal:portfolio-tailor` and `/portfolio-journal:portfolio-references`. In Codex use `$portfolio-review`, `$portfolio-tailor` and `$portfolio-references`. The examples below use manual Claude skill names.
+
+### Review my entire portfolio
+
+```text
+/portfolio-review
+Review my home page and accessible projects from recruiter, design lead
+and director perspectives. Trace the first project through to contact.
+Show what each reader can verify, which card promises too much and
+the three fixes that matter most. Don't edit or publish anything.
+```
+
+### Tailor it to one opening
+
+```text
+/portfolio-tailor
+Compare job.md with my portfolio and approved case notes. Map the
+must-haves to evidence. Draft a separate headline, project order,
+card copy and lead opening. Flag missing proof privately. Leave my
+master portfolio alone and do not apply for the job.
+```
+
+### Find references for a particular decision
+
+```text
+/portfolio-references
+Find two relevant cases about interaction errors and focus. Verify the
+original pages if available. Show the specific design decision, what
+I can adapt and where the comparison breaks down. Save nothing.
+```
+
+### Keep the library current
+
+> Review entries older than 90 days and any with no verification date. Recheck public sources. Save verified revisions and failed checks to my approved private references.jsonl file. Keep inaccessible material out of recommendations. Report what changed.
+
+This refresh runs when requested. It does not schedule future work. With no browsing access, prior notes remain unverified. See the [library instructions](skills/portfolio-references/SKILL.md) and [six starter references](skills/portfolio-references/references.json).
+
+### Combine the three
+
+> Review the portfolio first. Tailor a private variant to the attached role. If the lead case needs a clearer explanation, use a relevant verified reference for inspiration. Keep external examples out of my project history and show me the proposed copy separately.
 
 ## Adapt one case for different audiences
 
@@ -221,6 +264,9 @@ Install the skills together to resolve shared guidance. The examples use manual 
 | /design-critique | Critique this multi-item editor and identify ambiguous targets and recovery risks. |
 | /case-storyboard | Propose distinct narratives for the same notes and choose one with a visual sequence. |
 | /portfolio-consistency | Compare shared styles across my portfolio. Keep intentional exceptions. |
+| /portfolio-review | Trace the reader journey and prioritize portfolio-wide fixes. |
+| /portfolio-tailor | Adapt a private portfolio variant to this job description. |
+| /portfolio-references | Find and verify published cases about a specific decision. |
 | /design-voice | Use my own samples to refine the opening. |
 | /case-compress | Give me a project card and a short recruiter version. |
 | /case-presentation | Build a timed interview deck with private notes and questions. |
@@ -245,6 +291,9 @@ The visual skills can run individually. Art direction plans the placement. Asset
 | Matching my writing style | `/design-voice` |
 | Writing shorter versions | `/case-compress` |
 | Preparing an interview deck | `/case-presentation` |
+| Reviewing my whole site | `/portfolio-review` |
+| Adapting to a job posting | `/portfolio-tailor` |
+| Finding and updating public examples | `/portfolio-references` |
 | Starting a new project | `/portfolio-journal` |
 | Redesigning an existing application | `/portfolio-journal` |
 | Recovering an undocumented project | `/portfolio-journal` |

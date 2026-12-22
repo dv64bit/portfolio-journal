@@ -11,6 +11,8 @@ For portfolio memory, active evidence collection or a return visit read referenc
 
 ## Choose the task
 
+For the whole portfolio journey use portfolio-review. For a specific job description use portfolio-tailor. To find or maintain published case references use portfolio-references. Read the matching sibling SKILL.md. Keep role variants private, cite prior research accurately and never apply for a role or publish automatically.
+
 For author voice use design-voice. For shorter formats use case-compress. For interview decks and rehearsal use case-presentation. Read the matching sibling SKILL.md and references/communication.md. Keep the same facts across all formats and separate private guidance from audience copy.
 
 For cross-page drift use the sibling portfolio-consistency skill. For an interactive comparison, state walkthrough or motion prototype use case-interaction. Read the corresponding sibling SKILL.md. See references/render-checks.md for local comparisons. Preserve the original page and respect review-only scope.

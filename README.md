@@ -1,4 +1,8 @@
-# Portfolio Journal v7.5
+# Portfolio Journal v7.6
+
+## Review the portfolio and prepare for a role
+
+Use portfolio-review for an end-to-end review, portfolio-tailor for a specific job description and portfolio-references for a searchable library of design precedents. The library starts with six prior research entries. Refresh public sources on demand and keep your own updates in a private file. No background schedule or external publishing is included.
 
 ## Writing and interview formats
 
@@ -14,7 +18,7 @@ Use portfolio-strategy to decide which projects belong together, case-evidence-a
 
 ## Continue across sessions
 
-The toolkit includes 21 skills with [portfolio conventions and evidence follow-up](skills/portfolio-journal/references/continuity.md) and a [ten-dimension quality review](skills/portfolio-journal/references/review.md). Ask portfolio-journal to remember conventions in the destination portfolio, preserve options during design and revisit unanswered questions. Ask case-audit for the full review. Writing modes apply the checks privately.
+The toolkit includes 24 skills with [portfolio conventions and evidence follow-up](skills/portfolio-journal/references/continuity.md) and a [ten-dimension quality review](skills/portfolio-journal/references/review.md). Ask portfolio-journal to remember conventions in the destination portfolio, preserve options during design and revisit unanswered questions. Ask case-audit for the full review. Writing modes apply the checks privately.
 
 Existing journals work without migration. Update the installed skills. New memory stays in the private journal on this machine and is created only on a requested or authorized tracking write. Keep the journal out of deployments. A different machine needs access to the same authorized records.
 
@@ -44,6 +48,9 @@ Install the skills together to resolve shared guidance. The examples use manual 
 | /design-critique | Critique this multi-item editor and identify ambiguous targets and recovery risks. |
 | /case-storyboard | Propose distinct narratives for the same notes and choose one with a visual sequence. |
 | /portfolio-consistency | Compare shared styles across my portfolio. Keep intentional exceptions. |
+| /portfolio-review | Trace the reader journey and prioritize portfolio-wide fixes. |
+| /portfolio-tailor | Adapt a private portfolio variant to this job description. |
+| /portfolio-references | Find and verify published cases about a specific decision. |
 | /design-voice | Use my own samples to refine the opening. |
 | /case-compress | Give me a project card and a short recruiter version. |
 | /case-presentation | Build a timed interview deck with private notes and questions. |
