@@ -11,6 +11,8 @@ For portfolio memory, active evidence collection or a return visit read referenc
 
 ## Choose the task
 
+Use the current installed guidance when it differs from an older journal snapshot. Keep project-specific privacy rules, designer instructions, corrections and original evidence intact. Read only the references for the active request. For an ordinary writing request, skip unrelated review, comparison and presentation workflows.
+
 For the whole portfolio journey use portfolio-review. For a specific job description use portfolio-tailor. To find or maintain published case references use portfolio-references. Read the matching sibling SKILL.md. Keep role variants private, cite prior research accurately and never apply for a role or publish automatically.
 
 For author voice use design-voice. For shorter formats use case-compress. For interview decks and rehearsal use case-presentation. Read the matching sibling SKILL.md and references/communication.md. Keep the same facts across all formats and separate private guidance from audience copy.
@@ -29,7 +31,7 @@ For writing, refinement, rewriting or case study benchmarking, read the installe
 - From journals discovers sources in scoped directories, reconciles all relevant phases and writes for a portfolio destination. Also use this as a source step if the user explicitly asks to edit with journals. Never add external material to an existing-only request.
 - For a critique apply Draft and review and show a concrete revision with reasons.
 
-For a focused request, read the corresponding sibling ../NAME/SKILL.md when installed. Use only the requested steps. A request for existing material only takes priority over external comparisons.
+For a focused request, read SKILL.md in the matching sibling directory when installed. Use only the requested steps. A request for existing material only takes priority over external comparisons.
 
 - Recover rationale with case-interview. Review draft claims with case-audit. Review the product flow itself with design-critique.
 - Compare alternative story arcs with case-storyboard. Use case-benchmark for comparisons against published projects, and the internal review above for self-assessment.

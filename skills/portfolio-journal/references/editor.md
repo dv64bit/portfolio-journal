@@ -34,7 +34,7 @@ Select the smallest visual sequence that explains the story. Use a matched pair 
 
 For every number check the population, task, denominator, timing, collection method, confounders and attribution. Different samples, tasks or measures may deserve separate descriptions. Do not calculate lift from noncomparable observations. For small walkthroughs prefer raw counts, describe the exact question or moment, and keep the counterexample that still worries you. Never imply a target, testimonial, launch, or adoption number proves usability or business impact. Report no measured outcome when none exists. Label later research as retrospective when relevant. A missing measurement can be a valuable next step.
 
-End with what the designer learned about this particular product and the most informative next check. Name who would do what, what you would observe and what a failure would change. Use conditional language for future tests. Do not add arbitrary success thresholds.
+Let the evidence determine the ending. A shipped change can close on a bounded result. An unresolved decision can close on the specific behavior that would change the recommendation. If a next test adds value and fits the requested scope, make it conditional and name what would change. Never add a retrospective lesson, a test or an arbitrary threshold just to complete a pattern.
 
 ## 6 · Challenge the draft
 

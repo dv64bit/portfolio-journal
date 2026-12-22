@@ -19,6 +19,12 @@ Correct or remove unsupported claims, false credit, invented quotes, unverified 
 
 Private notes may use a table with claim, source and date, original or retrospective, confidence, owner, sharing permission and revision needed. Keep notes separate from candidate-facing writing.
 
+## Final challenge for a substantial case
+
+Read the draft without metadata, decorative visuals or tool names. What specific choice can the reader still describe? Check the strongest claim against the most inconvenient source, including dissent, failed attempts and later corrections. If cutting a paragraph changes nothing about the task, decision or proof, consider removing it within the requested editing scope.
+
+Then read only the opening, headings and captions. They should convey the same delivery status, ownership and consequence as the body. Try defending one disputed sentence in an interview. If the answer requires inventing a reason, narrow the sentence. Keep these checks private. Never force this sequence into the public narrative.
+
 ## Optional blind review
 
 For a human evaluation, prepare an anonymized, cleared draft and a separate reviewer sheet. Keep the source key and intended answers private. Never contact reviewers or share material automatically. Record actual reader feedback separately from simulated critique.

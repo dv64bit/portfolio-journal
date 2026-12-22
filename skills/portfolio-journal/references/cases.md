@@ -6,6 +6,12 @@ Read CORE/references/continuity.md. When authorized, check the destination’s c
 
 When adapting voice, length or interview format, use communication.md and the relevant sibling workflow. Preserve the source boundaries for the active mode.
 
+## Editorial priority
+
+Preserve the user's requested format, editing depth and source boundary throughout. Treat general guidance on cards, visuals, headings, credit lines and next tests as conditional. For a source-only edit, never introduce an undocumented method, implied alternative, proposed test or personal motive as part of the original story. A private suggestion can be useful when the user allows notes.
+
+Before writing, identify the turning point in one plain sentence and the best evidence against your preferred interpretation. If a final design, cause or result is unknown, say so where it matters. When source material permits, let the reader see the moment the original idea became insufficient. If it does not, keep the story small.
+
 ## Intake shared by all modes
 
 - Identify the project, source(s), output location, intended role, language and desired intervention from the request and accessible workspace. Preserve the author's voice, first-person ownership and level of certainty. Default to a hybrid product and UI/UX lens in the source language. For a single story with both roles, join the product consequence to the interaction that drives it. Avoid two parallel process narratives.

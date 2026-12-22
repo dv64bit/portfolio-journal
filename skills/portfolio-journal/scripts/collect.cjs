@@ -17,7 +17,7 @@ function scan(p){
  const items=list(p)
  if(journal.test(path.basename(p))||items.some(e=>e.name==='log.md')&&items.some(e=>['brief.md','decision.md','captures.jsonl','baseline.md'].includes(e.name)))found.add(p)
  for(const item of items){
-  if(item.isSymbolicLink()||deny.has(item.name))continue
+  if(item.isSymbolicLink()||deny.has(item.name)||(item.name.startsWith('.')&&!journal.test(item.name)))continue
   if(item.isDirectory())scan(path.join(p,item.name))
   else if(item.isFile() && /^(?:.*[-_ ])?(?:portfolio[-_ ]journal|journal[-_ ]portfolio|design[-_ ]journal|journal|decision[-_ ]log)(?:[-_ ].*)?\.(md|mdx|txt|jsonl)$/i.test(item.name))found.add(path.join(p,item.name))
  }
@@ -27,7 +27,7 @@ const sensitive=/(^\.|credentials|secrets?|password|^id_rsa|^tokens?\.)/i
 function files(p,out){
  for(const item of list(p)){
   const file=path.join(p,item.name)
-  if(deny.has(item.name))continue
+  if(deny.has(item.name)||item.name==='.context.jsonl')continue
   if(item.isSymbolicLink()||sensitive.test(item.name)){warnings.push('Skipped hidden, sensitive or linked entry '+file);continue}
   if(item.isDirectory())files(file,out)
   else if(item.isFile())out.push(file)

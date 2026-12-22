@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - name: Run Node tests with browser fixtures
@@ -25,3 +25,15 @@ jobs:
           export JOURNAL_CHROMIUM="$(command -v google-chrome)"
           export JOURNAL_BROWSER_TEST=1
           node --test --test-concurrency=1 tests/*.test.cjs
+  hosts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check local plugin install and project skill discovery
+        run: |
+          npm install --prefix "$RUNNER_TEMP/clients" --no-audit --no-fund @anthropic-ai/claude-code @openai/codex
+          export PATH="$RUNNER_TEMP/clients/node_modules/.bin:$PATH"
+          timeout 240 python3 tests/hosts.py
