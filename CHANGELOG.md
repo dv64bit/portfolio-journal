@@ -1,5 +1,9 @@
 # Changes
 
+## 7.5.0
+- Adapt tone with design-voice, shorten case studies with case-compress and prepare interviews with case-presentation.
+- Add a local HTML deck builder with a separate private guide, speaking budget validation and synthetic tests.
+
 ## 7.4.0
 - Compare rendered portfolio components across pages with portfolio-consistency and the optional offline comparison helper.
 - Build interactive demonstrations with case-interaction and a reusable keyboard-accessible sequence script.

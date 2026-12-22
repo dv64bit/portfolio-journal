@@ -1,4 +1,45 @@
-# Portfolio Journal v7.4 — Prompt Cheat Sheet
+# Portfolio Journal v7.5 — Prompt Cheat Sheet
+
+## Adapt one case for different audiences
+
+In the Claude Code plugin use `/portfolio-journal:design-voice`, `/portfolio-journal:case-compress` and `/portfolio-journal:case-presentation`. In Codex use `$design-voice`, `$case-compress` and `$case-presentation`. The examples below use manually installed Claude skill names.
+
+### Keep my voice
+
+```text
+/design-voice
+I wrote sample-a.md and sample-b.md. Use them for tone only.
+Revise the opening of checkout.md. Keep my contribution and the
+prototype status accurate. Show me which phrases you preserved.
+Do not save a profile.
+```
+
+To reuse an approved preference later, say “Remember my preference for concrete openings in this portfolio's private journal. Save the rule only.” With no samples, ask for a light edit that preserves the current voice.
+
+### Give me a shorter case
+
+```text
+/case-compress
+From checkout.md produce a 35-word project card, a recruiter summary
+under 100 words and a 30-second spoken introduction. Keep the release
+status and tradeoff. Put counts outside the copy. Leave the page alone.
+```
+
+### Prepare for a panel
+
+```text
+/case-presentation
+Build an offline interview deck from my existing case and permitted
+screenshots. I have eight minutes to present and two for questions.
+Include a shorter route, timed speaker notes, likely design-lead
+questions and honest answers in a separate private guide.
+```
+
+For a different format specify PPTX, PDF or a slide outline. Export support depends on the host. For the included HTML option see the [presentation instructions](skills/case-presentation/SKILL.md) and [fictional example input](skills/case-presentation/example.json). Never share the private input or notes with the audience.
+
+### Combine them
+
+> Use my approved voice preferences, then make a concise card and a five-minute interview deck from the same original case. Check that every version credits the right people and keeps the same evidence limitations. Save only the requested deliverables in a new private folder.
 
 ## Keep new assets consistent with your portfolio
 
@@ -180,6 +221,9 @@ Install the skills together to resolve shared guidance. The examples use manual 
 | /design-critique | Critique this multi-item editor and identify ambiguous targets and recovery risks. |
 | /case-storyboard | Propose distinct narratives for the same notes and choose one with a visual sequence. |
 | /portfolio-consistency | Compare shared styles across my portfolio. Keep intentional exceptions. |
+| /design-voice | Use my own samples to refine the opening. |
+| /case-compress | Give me a project card and a short recruiter version. |
+| /case-presentation | Build a timed interview deck with private notes and questions. |
 | /case-interaction | Build a reversible, keyboard-accessible demonstration with a static fallback. |
 | /portfolio-strategy | Choose two projects for a product design role and explain what each proves. |
 | /case-differentiation | Replace a generic opening with my strongest supported design decision. |
@@ -198,6 +242,9 @@ The visual skills can run individually. Art direction plans the placement. Asset
 | Verifying claims or locating missing proof | `/case-evidence-audit` |
 | Comparing visual conventions across pages | `/portfolio-consistency` |
 | Building a working comparison or walkthrough | `/case-interaction` |
+| Matching my writing style | `/design-voice` |
+| Writing shorter versions | `/case-compress` |
+| Preparing an interview deck | `/case-presentation` |
 | Starting a new project | `/portfolio-journal` |
 | Redesigning an existing application | `/portfolio-journal` |
 | Recovering an undocumented project | `/portfolio-journal` |

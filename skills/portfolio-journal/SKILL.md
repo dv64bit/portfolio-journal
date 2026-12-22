@@ -11,6 +11,8 @@ For portfolio memory, active evidence collection or a return visit read referenc
 
 ## Choose the task
 
+For author voice use design-voice. For shorter formats use case-compress. For interview decks and rehearsal use case-presentation. Read the matching sibling SKILL.md and references/communication.md. Keep the same facts across all formats and separate private guidance from audience copy.
+
 For cross-page drift use the sibling portfolio-consistency skill. For an interactive comparison, state walkthrough or motion prototype use case-interaction. Read the corresponding sibling SKILL.md. See references/render-checks.md for local comparisons. Preserve the original page and respect review-only scope.
 
 For a selection or evidence request, route to the matching sibling skill before drafting. Read references/selection.md for shared scope and fallback guidance.

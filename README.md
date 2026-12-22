@@ -1,4 +1,8 @@
-# Portfolio Journal v7.4
+# Portfolio Journal v7.5
+
+## Writing and interview formats
+
+Use design-voice to preserve the author's tone, case-compress to produce shorter versions and case-presentation to build an interview deck with a separate rehearsal guide. The optional offline HTML builder requires Node 18+. These workflows can use existing material without starting a journal.
 
 ## Interactive storytelling and consistency
 
@@ -10,7 +14,7 @@ Use portfolio-strategy to decide which projects belong together, case-evidence-a
 
 ## Continue across sessions
 
-The toolkit includes 18 skills with [portfolio conventions and evidence follow-up](skills/portfolio-journal/references/continuity.md) and a [ten-dimension quality review](skills/portfolio-journal/references/review.md). Ask portfolio-journal to remember conventions in the destination portfolio, preserve options during design and revisit unanswered questions. Ask case-audit for the full review. Writing modes apply the checks privately.
+The toolkit includes 21 skills with [portfolio conventions and evidence follow-up](skills/portfolio-journal/references/continuity.md) and a [ten-dimension quality review](skills/portfolio-journal/references/review.md). Ask portfolio-journal to remember conventions in the destination portfolio, preserve options during design and revisit unanswered questions. Ask case-audit for the full review. Writing modes apply the checks privately.
 
 Existing journals work without migration. Update the installed skills. New memory stays in the private journal on this machine and is created only on a requested or authorized tracking write. Keep the journal out of deployments. A different machine needs access to the same authorized records.
 
@@ -40,6 +44,9 @@ Install the skills together to resolve shared guidance. The examples use manual 
 | /design-critique | Critique this multi-item editor and identify ambiguous targets and recovery risks. |
 | /case-storyboard | Propose distinct narratives for the same notes and choose one with a visual sequence. |
 | /portfolio-consistency | Compare shared styles across my portfolio. Keep intentional exceptions. |
+| /design-voice | Use my own samples to refine the opening. |
+| /case-compress | Give me a project card and a short recruiter version. |
+| /case-presentation | Build a timed interview deck with private notes and questions. |
 | /case-interaction | Build a reversible, keyboard-accessible demonstration with a static fallback. |
 | /portfolio-strategy | Choose two projects for a product design role and explain what each proves. |
 | /case-differentiation | Replace a generic opening with my strongest supported design decision. |

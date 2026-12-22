@@ -4,6 +4,8 @@ Use this for writing tasks. CORE means the installed portfolio-journal folder. R
 
 Read CORE/references/continuity.md. When authorized, check the destination’s conventions and the source journal’s unresolved gaps independently. Use read-only status during editorial work. Do not expand an existing-only source set. Apply the ten review dimensions privately before delivery.
 
+When adapting voice, length or interview format, use communication.md and the relevant sibling workflow. Preserve the source boundaries for the active mode.
+
 ## Intake shared by all modes
 
 - Identify the project, source(s), output location, intended role, language and desired intervention from the request and accessible workspace. Preserve the author's voice, first-person ownership and level of certainty. Default to a hybrid product and UI/UX lens in the source language. For a single story with both roles, join the product consequence to the interaction that drives it. Avoid two parallel process narratives.

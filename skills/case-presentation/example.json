@@ -1,0 +1,25 @@
+{
+  "title": "Fictional prototype · Order changes",
+  "budget": 45,
+  "slides": [
+    {
+      "title": "A request can still be declined",
+      "body": "I explored how to show a delivery address change while the warehouse checks the request.",
+      "seconds": 20,
+      "notes": "Explain the gap between receipt and approval. I owned status copy. Point out the pending interval. Source D01."
+    },
+    {
+      "title": "Keep the confirmed address visible",
+      "body": "A second address adds a line, but it preserves the destination the driver still has. This proposal is untested.",
+      "seconds": 25,
+      "notes": "Compare the simpler single address with the two labels. Source D02. Next I would ask which address the driver will use."
+    }
+  ],
+  "shortRoute": "Use the second slide and briefly introduce the pending state.",
+  "questions": [
+    {
+      "question": "Why keep two addresses?",
+      "answer": "The warehouse can decline a change. I cannot claim that the wording prevents mistakes without testing it."
+    }
+  ]
+}

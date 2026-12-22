@@ -68,7 +68,7 @@ test('plugin and journal route every specialist workflow',()=>{
  const marketplace=require('../.claude-plugin/marketplace.json')
  assert.ok(marketplace.plugins.some(p=>p.name===plugin.name && p.source==='./'))
  const router=read(path.join(core,'SKILL.md'))
- for(const name of ['case-art-direction','case-assets','case-visual-qa','case-interview','case-audit','design-critique','case-storyboard','case-benchmark','portfolio-strategy','case-differentiation','case-evidence-audit','portfolio-consistency','case-interaction']){
+ for(const name of ['case-art-direction','case-assets','case-visual-qa','case-interview','case-audit','design-critique','case-storyboard','case-benchmark','portfolio-strategy','case-differentiation','case-evidence-audit','portfolio-consistency','case-interaction','design-voice','case-compress','case-presentation']){
   assert.ok(router.includes(name),name)
   assert.ok(fs.existsSync(path.join(skills,name,'SKILL.md')),name)
  }
