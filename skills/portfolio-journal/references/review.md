@@ -1,6 +1,6 @@
 # Private editorial review
 
-For each item record the supporting line, source and any unresolved issue. Mark supported, incomplete or genuinely inapplicable. Never award credit for an unverified claim. There is no universal score or required number of decisions.
+For each item record the supporting line, source and any unresolved issue. Use the four verdicts below consistently, including unverified when the necessary evidence is missing. Never award credit for an unverified claim. There is no universal score or required number of decisions.
 
 - Can someone skimming find the user, task, stakes and actual delivery status?
 - Can they distinguish the designer's judgment from team and tool contributions?
@@ -18,12 +18,6 @@ For each item record the supporting line, source and any unresolved issue. Mark 
 Correct or remove unsupported claims, false credit, invented quotes, unverified release status, confidential material and misleading comparisons. If unresolved, label the piece a private draft. For each sensitive image require explicit clearance. A clean checklist is not permission to publish.
 
 Private notes may use a table with claim, source and date, original or retrospective, confidence, owner, sharing permission and revision needed. Keep notes separate from candidate-facing writing.
-
-## Final challenge for a substantial case
-
-Read the draft without metadata, decorative visuals or tool names. What specific choice can the reader still describe? Check the strongest claim against the most inconvenient source, including dissent, failed attempts and later corrections. If cutting a paragraph changes nothing about the task, decision or proof, consider removing it within the requested editing scope.
-
-Then read only the opening, headings and captions. They should convey the same delivery status, ownership and consequence as the body. Try defending one disputed sentence in an interview. If the answer requires inventing a reason, narrow the sentence. Keep these checks private. Never force this sequence into the public narrative.
 
 ## Optional blind review
 

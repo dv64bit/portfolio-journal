@@ -34,6 +34,6 @@ jobs:
           persist-credentials: false
       - name: Check local plugin install and project skill discovery
         run: |
-          npm install --prefix "$RUNNER_TEMP/clients" --no-audit --no-fund @anthropic-ai/claude-code @openai/codex
+          npm install --prefix "$RUNNER_TEMP/clients" --no-audit --no-fund @anthropic-ai/claude-code@2.1.354 @openai/codex@0.179.0
           export PATH="$RUNNER_TEMP/clients/node_modules/.bin:$PATH"
           timeout 240 python3 tests/hosts.py

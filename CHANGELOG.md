@@ -1,5 +1,10 @@
 # Changes
 
+## 7.6.1
+- Make visuals and next tests conditional on the evidence and editing scope. Preserve older journals when using the current guidance.
+- Skip unrelated hidden directories during discovery. Check actual sibling skill paths.
+- Add browser regression tests to CI, host installation checks, a journal upgrade fixture and a worked editorial benchmark.
+
 ## 7.6.0
 - Review the full reader journey with portfolio-review and create role-specific variants with portfolio-tailor.
 - Search six prior research entries and maintain a private, dated library with portfolio-references. Verification is on demand.

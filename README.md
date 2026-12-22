@@ -1,5 +1,14 @@
 # Portfolio Journal v7.6
 
+## Start with the task
+
+- Capture a design change with `/portfolio-journal`.
+- Keep an existing story's structure with `/case-refine` or rebuild it with `/case-rewrite`.
+- Use `/case-write` for a brief and `/case-from-journals` for existing project records.
+- Review the result with `/case-audit`. For source verification use `/case-evidence-audit`.
+
+[Read a worked case and its editorial benchmark](tests/case-study/benchmark.md) · [Browse the prompt guide](How%20To%20Use%20.md)
+
 ## Review the portfolio and prepare for a role
 
 Use portfolio-review for an end-to-end review, portfolio-tailor for a specific job description and portfolio-references for a searchable library of design precedents. The library starts with six prior research entries. Refresh public sources on demand and keep your own updates in a private file. No background schedule or external publishing is included.
@@ -77,7 +86,7 @@ In Claude Code, install all skills as a plugin from this repository:
 /plugin install portfolio-journal --marketplace dv64bit/portfolio-journal
 ```
 
-On older Claude Code versions run `/plugin marketplace add dv64bit/portfolio-journal` first, then `/plugin install portfolio-journal@portfolio-journal`. To update this plugin from a shell run `claude plugin update portfolio-journal@portfolio-journal`. Plugin skills are namespaced, so the commands below become /portfolio-journal:case-refine, /portfolio-journal:portfolio-journal and so on. Remove any copied skill folders from ~/.claude/skills/ so only one version loads.
+On older Claude Code versions run `/plugin marketplace add dv64bit/portfolio-journal` first, then `/plugin install portfolio-journal@portfolio-journal`. To update this plugin from a shell run `claude plugin update portfolio-journal@portfolio-journal`. Plugin skills are namespaced, so the commands below become /portfolio-journal:case-refine, /portfolio-journal:portfolio-journal and so on. Back up any local customizations and move duplicate Portfolio Journal folders out of ~/.claude/skills/ so only one copy loads.
 
 To install without the plugin system, copy the skill folders inside skills/ side by side into ~/.claude/skills/ for Claude Code, ~/.agents/skills/ for Codex, or your agent's supported project skills directory. For a single Claude Code project use .claude/skills/. Each skill folder should directly contain SKILL.md. Keep portfolio-journal beside its companion skills. You can also install only portfolio-journal and ask for the original four writing modes in plain language. Reopen the agent to discover commands.
 
@@ -123,7 +132,7 @@ Use skills/portfolio-journal/SKILL.md for design work. Read the private brief an
 
 ## Setup details
 
-Node 18+ runs scripts/journal.cjs. No dependencies for init. Web capture requires the playwright package and Chromium. If needed and allowed, install them in the skill directory with npm install --no-save playwright and npx playwright install chromium, or use existing browser tools. JOURNAL_CHROMIUM can point to a compatible local Chromium executable. Android uses adb on PATH. iOS uses Xcode's xcrun on macOS. See SKILL.md for commands. The helper captures the current native screen, it does not launch or navigate apps. Some Android versions omit focus information and will require an alternative trusted capture method.
+Node 18+ runs scripts/journal.cjs. No dependencies for init. Web capture requires Playwright 1.48+ and Chromium. If needed and allowed, install them in the skill directory with npm install --no-save playwright and npx playwright install chromium, or use existing browser tools. JOURNAL_CHROMIUM can point to a compatible local Chromium executable. Android uses adb on PATH. iOS uses Xcode's xcrun on macOS. See SKILL.md for commands. The helper captures the current native screen, it does not launch or navigate apps. Some Android versions omit focus information and will require an alternative trusted capture method.
 
 Setup appends a marked rule in each selected instruction file and an ignore line to .gitignore. Private .portfolio-journal/ contains brief.md, log.md, decision.md, workflow-v4.md, baseline.md, catalog.md, start.md, writing-v4.md, editor-v4.md, review-v4.md and research-v4.md and, after capture, images/ and captures.jsonl. Init preserves existing files, including the workflow snapshot. Review that snapshot after upgrading. Git ignore does not encrypt files or exclude them from backups, dev servers or deployments. Keep approved private backups. To disable, remove the marked rule from each instruction file and retain the ignore line while notes remain.
 

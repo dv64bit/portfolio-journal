@@ -1,5 +1,11 @@
 # Portfolio Journal v7.6 — Prompt Cheat Sheet
 
+## Check the case before publishing
+
+> Review my draft against the actual evidence. Find the strongest detail that contradicts my preferred story. Read the opening and captions alone and tell me what a reviewer would think I owned, what shipped and what remains unknown. Correct anything misleading. Preserve the strongest original phrasing. Keep editorial notes separate.
+
+For a blind writing exercise give only the [fictional input](tests/case-study/input.md) to a fresh session. Compare the result with the [worked case and reviewer key](tests/case-study/benchmark.md) afterward. Never use the exercise as evidence in your own portfolio.
+
 ## Review, tailor and research
 
 For the Claude Code plugin use `/portfolio-journal:portfolio-review`, `/portfolio-journal:portfolio-tailor` and `/portfolio-journal:portfolio-references`. In Codex use `$portfolio-review`, `$portfolio-tailor` and `$portfolio-references`. The examples below use manual Claude skill names.

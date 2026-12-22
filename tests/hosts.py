@@ -13,6 +13,7 @@ version = json.loads((root / '.claude-plugin/plugin.json').read_text())['version
 
 with tempfile.TemporaryDirectory() as scratch:
     home = Path(scratch)
+    (home / 'codex').mkdir()
     project = home / 'example'
     profile = dict(HOME=str(home), PATH=os.environ['PATH'],
                    CODEX_HOME=str(home / 'codex'),
